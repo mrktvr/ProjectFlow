@@ -1,0 +1,129 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 97 packages in 3s
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+projectflow-a1@0.2.0 /workspace/scratch/f0de681ecc36/pf
+├── @fontsource-variable/dm-sans@5.3.1
+├── @fontsource-variable/lora@5.3.1
+├── @reduxjs/toolkit@2.8.2
+├── @types/react-dom@19.1.0
+├── @types/react@19.1.0
+├── @vitejs/plugin-react@5.2.0
+├── lucide-react@0.577.0
+├── react-dom@19.1.0
+├── react-redux@9.2.0
+├── react@19.1.0
+├── typescript@5.8.3
+├── vite@7.3.8
+└── vitest@5.1.2
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> projectflow-a1@0.2.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /workspace/scratch/f0de681ecc36/pf
+
+
+ Test Files  1 passed (1)
+      Tests  14 passed (14)
+   Start at  16:56:21
+   Duration  524ms (transform 62%, tests 25%, import 12%, worker 1%)
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> projectflow-a1@0.2.0 test:offline
+> node tests/offline-check.cjs
+
+✔ seed data and analytics are consistent (4.685675ms)
+✔ create project and task, then complete task; results persist in the same API instance (5.377691ms)
+✔ controlled read failures reject and a normal retry recovers (5.11281ms)
+✔ blank and duplicate project names and oversized descriptions are rejected (4.884685ms)
+✔ invalid task and project references do not mutate stored records (10.017938ms)
+✔ returned entities are isolated from the mock database (7.138314ms)
+✔ analytics handles empty dataset and projects without tasks (0.163738ms)
+✔ independent API instances start from the original seed (3.534514ms)
+✔ invalid deadlines, priorities and update targets never change existing records (7.731491ms)
+✔ a saved empty workspace stays empty on reload (19.329222ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1079.289879
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+found 0 vulnerabilities
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+found 0 vulnerabilities
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> projectflow-a1@0.2.0 build
+> npm run typecheck && vite build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> projectflow-a1@0.2.0 typecheck
+> tsc --noEmit
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 1782 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                             0.62 kB │ gzip:  0.36 kB
+dist/assets/lora-vietnamese-wght-normal-CfJ7gtf3.woff2      8.99 kB
+dist/assets/lora-symbols-wght-normal-DQ5VrUkH.woff2        17.25 kB
+dist/assets/dm-sans-latin-ext-wght-normal-BOFOeGcA.woff2   18.23 kB
+dist/assets/lora-latin-ext-wght-normal-C2Wlntb9.woff2      20.09 kB
+dist/assets/lora-cyrillic-wght-normal-UWPuZLjM.woff2       21.23 kB
+dist/assets/lora-cyrillic-ext-wght-normal-YcVxMP-u.woff2   23.64 kB
+dist/assets/lora-math-wght-normal-sOy7rEfW.woff2           29.24 kB
+dist/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2       36.93 kB
+dist/assets/lora-latin-wght-normal-BiLcIKcI.woff2          37.79 kB
+dist/assets/index-BE7obxhC.css                             19.84 kB │ gzip:  6.21 kB
+dist/assets/index-BkC975PQ.js                             246.23 kB │ gzip: 79.44 kB
+✓ built in 2.14s
+  ➜  Local:   http://127.0.0.1:4173/
+Running 1440 /
+Dashboard
+Running 1440 /projects
+Projects
+Running 1440 /tasks
+Board
+Running Keyboard navigation
+Running Simulated error recovery
+Error
+Recovered
+Running CRUD and reload
+After-completion
+Running 1366 /
+Dashboard-laptop
+Running 1366 /projects
+Projects-laptop
+Running 1366 /tasks
+Board-laptop
+Running 390 /
+Dashboard-mobile
+Running 390 /projects
+Projects-mobile
+Running 390 /tasks
+Board-mobile
+PASS 50 checks, 12 captures
+Summit opens its own four tasks
+Empty search and clear
+Drag Build navigation to Done
+Dashboard shows 5 of 9, Summit 3 of 4, refresh kept 56%
+Dashboard one-click completion
+Duplicate rejected with no project added, Escape closes editor
+No horizontal overflow at 12 widths, 320–1440 px with a long project name on /projects
+No horizontal overflow at 12 widths, 320–1440 px with a long project name on /
+No horizontal overflow at 12 widths, 320–1440 px with a long project name on /tasks
+Phone view creation, status change and reload
+Browser interactions completed

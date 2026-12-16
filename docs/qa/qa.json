@@ -1,0 +1,530 @@
+{
+  "origin": "http://127.0.0.1:4173",
+  "platform": "Linux",
+  "playwright": "1.62.0",
+  "captures": [
+    {
+      "file": "Dashboard.png",
+      "route": "http://127.0.0.1:4173/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "title": "Dashboard",
+      "current": [
+        "Dashboard"
+      ],
+      "projectCards": 0,
+      "taskCards": 0,
+      "progress": "OVERALL PROGRESS\n44%\n\n4 of 9 tasks completed",
+      "alert": null,
+      "sha256": "6f51e0b34e084cd8dfd41c4852837477b5dacfd233938dea855d3a4870b0f556"
+    },
+    {
+      "file": "Projects.png",
+      "route": "http://127.0.0.1:4173/projects",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "title": "Projects",
+      "current": [
+        "Projects"
+      ],
+      "projectCards": 3,
+      "taskCards": 0,
+      "progress": null,
+      "alert": null,
+      "sha256": "26b8021afabba5f1b6904f1c4d423192415cdfb1b66bd772c1ca38605a42b51b"
+    },
+    {
+      "file": "Board.png",
+      "route": "http://127.0.0.1:4173/tasks",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "title": "Task board",
+      "current": [
+        "Task board"
+      ],
+      "projectCards": 0,
+      "taskCards": 9,
+      "progress": null,
+      "alert": null,
+      "sha256": "82e25320f653b7bbd1f771d2480280ecdd499cfb5756d4ebaa4d8908a2dc42c6"
+    },
+    {
+      "file": "Error.png",
+      "route": "http://127.0.0.1:4173/projects",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "title": "Projects",
+      "current": [
+        "Projects"
+      ],
+      "projectCards": 0,
+      "taskCards": 0,
+      "progress": null,
+      "alert": "Couldn’t load your workspace\n\nSimulated API failure. Retry to recover.\n\nRetry",
+      "sha256": "c108cb6718ea979d83608b801b4030026e4c1e7747345cfbca4d21840f28f345"
+    },
+    {
+      "file": "Recovered.png",
+      "route": "http://127.0.0.1:4173/projects",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1440,
+      "scrollHeight": 900,
+      "title": "Projects",
+      "current": [
+        "Projects"
+      ],
+      "projectCards": 3,
+      "taskCards": 0,
+      "progress": null,
+      "alert": null,
+      "sha256": "57cb9a8ee1dca95cb65a9bea0a4717b979bbffde103a93eef5e17e325a88d2f5"
+    },
+    {
+      "file": "After-completion.png",
+      "route": "http://127.0.0.1:4173/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1440,
+      "scrollHeight": 951,
+      "title": "Dashboard",
+      "current": [
+        "Dashboard"
+      ],
+      "projectCards": 0,
+      "taskCards": 0,
+      "progress": "OVERALL PROGRESS\n50%\n\n5 of 10 tasks completed",
+      "alert": null,
+      "sha256": "864ae1ea1949584ce2a03b8b61faa48c598cb67e253584eb3a96e80482fb26a9"
+    },
+    {
+      "file": "Dashboard-laptop.png",
+      "route": "http://127.0.0.1:4173/",
+      "width": 1366,
+      "height": 768,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1366,
+      "scrollHeight": 768,
+      "title": "Dashboard",
+      "current": [
+        "Dashboard"
+      ],
+      "projectCards": 0,
+      "taskCards": 0,
+      "progress": "OVERALL PROGRESS\n44%\n\n4 of 9 tasks completed",
+      "alert": null,
+      "sha256": "782c214df8f5717b99eb32054f7547cd05a20a6e99183c0c1816d75cd75ed19a"
+    },
+    {
+      "file": "Projects-laptop.png",
+      "route": "http://127.0.0.1:4173/projects",
+      "width": 1366,
+      "height": 768,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1366,
+      "scrollHeight": 768,
+      "title": "Projects",
+      "current": [
+        "Projects"
+      ],
+      "projectCards": 3,
+      "taskCards": 0,
+      "progress": null,
+      "alert": null,
+      "sha256": "6aa6eabf19f3f32324a47cfd4183f7d2be85d898a45ef6099816c14d7e71ba2f"
+    },
+    {
+      "file": "Board-laptop.png",
+      "route": "http://127.0.0.1:4173/tasks",
+      "width": 1366,
+      "height": 768,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 1366,
+      "scrollHeight": 768,
+      "title": "Task board",
+      "current": [
+        "Task board"
+      ],
+      "projectCards": 0,
+      "taskCards": 9,
+      "progress": null,
+      "alert": null,
+      "sha256": "988688f463b790931cf43f948ccb7b8a8b522e958c6dbe5b5ee19c62a9f39bce"
+    },
+    {
+      "file": "Dashboard-mobile.png",
+      "route": "http://127.0.0.1:4173/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 390,
+      "scrollHeight": 1127,
+      "title": "Dashboard",
+      "current": [
+        "Dashboard"
+      ],
+      "projectCards": 0,
+      "taskCards": 0,
+      "progress": "OVERALL PROGRESS\n44%\n\n4 of 9 tasks completed",
+      "alert": null,
+      "sha256": "f762b27a6b9fe8c21a8b174b755f16b2ac91c13e80be6d65774fca87b3be2d9c"
+    },
+    {
+      "file": "Projects-mobile.png",
+      "route": "http://127.0.0.1:4173/projects",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 390,
+      "scrollHeight": 1610,
+      "title": "Projects",
+      "current": [
+        "Projects"
+      ],
+      "projectCards": 3,
+      "taskCards": 0,
+      "progress": null,
+      "alert": null,
+      "sha256": "6905e61183136d7714b40f943806d0c87ca836e89f9acb0be5018b74cda2802b"
+    },
+    {
+      "file": "Board-mobile.png",
+      "route": "http://127.0.0.1:4173/tasks",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "y": 0,
+      "scrollWidth": 390,
+      "scrollHeight": 2264,
+      "title": "Task board",
+      "current": [
+        "Task board"
+      ],
+      "projectCards": 0,
+      "taskCards": 9,
+      "progress": null,
+      "alert": null,
+      "sha256": "03a6e2754dfb4b66c0a802531675398937af1b072c17a256c5488a331f55acb9"
+    }
+  ],
+  "checks": [
+    {
+      "test": "Dashboard horizontal overflow",
+      "passed": true,
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "test": "Dashboard current page",
+      "passed": true,
+      "current": "dashboard"
+    },
+    {
+      "test": "Dashboard initial completion",
+      "passed": true,
+      "summary": "OVERALL PROGRESS\n44%\n\n4 of 9 tasks completed"
+    },
+    {
+      "test": "Projects horizontal overflow",
+      "passed": true,
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "test": "Projects current page",
+      "passed": true,
+      "current": "projects"
+    },
+    {
+      "test": "Projects seed projects",
+      "passed": true,
+      "count": 3
+    },
+    {
+      "test": "Board horizontal overflow",
+      "passed": true,
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "test": "Board current page",
+      "passed": true,
+      "current": "task board"
+    },
+    {
+      "test": "Board seed tasks",
+      "passed": true,
+      "count": 9
+    },
+    {
+      "test": "Projects receives keyboard focus",
+      "passed": true,
+      "styles": {
+        "outline": "solid",
+        "width": "3px",
+        "shadow": "none",
+        "keyboard": true
+      }
+    },
+    {
+      "test": "Tab and Enter navigate to Projects",
+      "passed": true,
+      "route": "http://127.0.0.1:4173/projects"
+    },
+    {
+      "test": "Error horizontal overflow",
+      "passed": true,
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "test": "Recovered horizontal overflow",
+      "passed": true,
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "test": "Simulated failure followed by retry",
+      "passed": true,
+      "projects": 3
+    },
+    {
+      "test": "Project creation",
+      "passed": true,
+      "count": 4
+    },
+    {
+      "test": "New project written to browser storage",
+      "passed": true,
+      "key": "projectflow.workspace.v1",
+      "expected": [
+        "Weekend field trip"
+      ],
+      "removed": null
+    },
+    {
+      "test": "Fourth project survives a full reload",
+      "passed": true,
+      "count": 4
+    },
+    {
+      "test": "Project renamed",
+      "passed": true,
+      "key": "projectflow.workspace.v1",
+      "expected": [
+        "Weekend field trip plan"
+      ],
+      "removed": null
+    },
+    {
+      "test": "Task linked to fourth project",
+      "passed": true,
+      "count": 10
+    },
+    {
+      "test": "Project, priority and due date retained",
+      "passed": true
+    },
+    {
+      "test": "Task renamed",
+      "passed": true,
+      "key": "projectflow.workspace.v1",
+      "expected": [
+        "Confirm campsite booking"
+      ],
+      "removed": "Book a campsite"
+    },
+    {
+      "test": "Done persisted across a full reload",
+      "passed": true
+    },
+    {
+      "test": "After-completion horizontal overflow",
+      "passed": true,
+      "width": 1440,
+      "scrollWidth": 1440
+    },
+    {
+      "test": "Dashboard updates from 4 of 9 to 5 of 10",
+      "passed": true,
+      "summary": "OVERALL PROGRESS\n50%\n\n5 of 10 tasks completed"
+    },
+    {
+      "test": "Project deletion guarded while a task is linked",
+      "passed": true,
+      "restriction": "disabled delete action",
+      "dialog": "Edit project\nProject name\nDescription\nMove or delete the linked tasks before deleting this project.\nDelete project\nCancel\nSave changes"
+    },
+    {
+      "test": "Protected project remains available",
+      "passed": true,
+      "count": 4
+    },
+    {
+      "test": "Task deletion",
+      "passed": true,
+      "count": 9
+    },
+    {
+      "test": "Deleted task removed from storage",
+      "passed": true,
+      "key": "projectflow.workspace.v1",
+      "expected": [
+        "Weekend field trip plan"
+      ],
+      "removed": "Confirm campsite booking"
+    },
+    {
+      "test": "Project deletion survives a full reload",
+      "passed": true,
+      "count": 3
+    },
+    {
+      "test": "Deleted project removed from storage",
+      "passed": true,
+      "key": "projectflow.workspace.v1",
+      "expected": [],
+      "removed": "Weekend field trip plan"
+    },
+    {
+      "test": "Baseline completion restored",
+      "passed": true
+    },
+    {
+      "test": "Dashboard-laptop horizontal overflow",
+      "passed": true,
+      "width": 1366,
+      "scrollWidth": 1366
+    },
+    {
+      "test": "Dashboard-laptop current page",
+      "passed": true,
+      "current": "dashboard"
+    },
+    {
+      "test": "Dashboard-laptop initial completion",
+      "passed": true,
+      "summary": "OVERALL PROGRESS\n44%\n\n4 of 9 tasks completed"
+    },
+    {
+      "test": "Projects-laptop horizontal overflow",
+      "passed": true,
+      "width": 1366,
+      "scrollWidth": 1366
+    },
+    {
+      "test": "Projects-laptop current page",
+      "passed": true,
+      "current": "projects"
+    },
+    {
+      "test": "Projects-laptop seed projects",
+      "passed": true,
+      "count": 3
+    },
+    {
+      "test": "Board-laptop horizontal overflow",
+      "passed": true,
+      "width": 1366,
+      "scrollWidth": 1366
+    },
+    {
+      "test": "Board-laptop current page",
+      "passed": true,
+      "current": "task board"
+    },
+    {
+      "test": "Board-laptop seed tasks",
+      "passed": true,
+      "count": 9
+    },
+    {
+      "test": "Dashboard-mobile horizontal overflow",
+      "passed": true,
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "test": "Dashboard-mobile current page",
+      "passed": true,
+      "current": "dashboard"
+    },
+    {
+      "test": "Dashboard-mobile initial completion",
+      "passed": true,
+      "summary": "OVERALL PROGRESS\n44%\n\n4 of 9 tasks completed"
+    },
+    {
+      "test": "Projects-mobile horizontal overflow",
+      "passed": true,
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "test": "Projects-mobile current page",
+      "passed": true,
+      "current": "projects"
+    },
+    {
+      "test": "Projects-mobile seed projects",
+      "passed": true,
+      "count": 3
+    },
+    {
+      "test": "Board-mobile horizontal overflow",
+      "passed": true,
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "test": "Board-mobile current page",
+      "passed": true,
+      "current": "task board"
+    },
+    {
+      "test": "Board-mobile seed tasks",
+      "passed": true,
+      "count": 9
+    },
+    {
+      "test": "Console clear",
+      "passed": true,
+      "messages": []
+    }
+  ],
+  "failures": [],
+  "console": [],
+  "assets": [
+    "/assets/index-BE7obxhC.css",
+    "/assets/index-BkC975PQ.js",
+    "/assets/lora-latin-wght-normal-BiLcIKcI.woff2",
+    "/assets/dm-sans-latin-wght-normal-Xz1IZZA0.woff2"
+  ],
+  "browser": "Chromium 158.0.8127.0",
+  "result": "PASS"
+}

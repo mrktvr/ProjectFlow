@@ -1,0 +1,95 @@
+"""Additional isolated UI checks against a local production preview."""
+from playwright.sync_api import sync_playwright, expect
+from pathlib import Path
+import hashlib, json, os
+
+base='http://127.0.0.1:4173'
+out=Path(os.getenv('QA_OUT','pfproof'))
+out.mkdir(exist_ok=True)
+results={'checks': [], 'shots': [], 'errors': []}
+def ok(s):
+    results['checks'].append(s)
+    print(s,flush=True)
+def capture(name):
+    page.mouse.move(0,0)
+    page.evaluate('document.fonts.ready')
+    page.evaluate('Promise.all(Array.from(document.images, img => img.decode()))')
+    data=page.screenshot(path=out/(name+'.png'),animations='disabled',caret='hide')
+    results['shots'].append({'file':name+'.png','route':page.url, 'size':page.viewport_size,
+        'sha256':hashlib.sha256(data).hexdigest()})
+def button(name):
+    return page.get_by_role('button',name=name,exact=True)
+def openpath(path):
+    page.goto(base+path)
+    page.locator('.hero,.project-card,.task-card').first.wait_for()
+def fit():
+    return page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None,args=['--disable-gpu'])
+    page=b.new_page(viewport={'width':1440,'height':900},reduced_motion='reduce',locale='en-US',timezone_id='Asia/Almaty')
+    page.set_default_timeout(5000)
+    page.on('pageerror',lambda e:results['errors'].append(str(e)))
+    page.on('console',lambda e:results['errors'].append(e.text) if e.type in ('error','warning') else None)
+    openpath('/projects')
+    page.locator('.project-card').first.get_by_text('Open board').click()
+    expect(page).to_have_url(base+'/tasks?project=p1')
+    expect(page.locator('.task-card')).to_have_count(4)
+    ok('Summit opens its own four tasks')
+    search=page.get_by_role('searchbox')
+    search.fill('missing')
+    expect(page.locator('.task-card')).to_have_count(0)
+    search.fill('')
+    expect(page.locator('.task-card')).to_have_count(4)
+    ok('Empty search and clear')
+    capture('Summit')
+    card=page.locator('.task-card').filter(has_text='Build navigation')
+    card.drag_to(page.locator('.lane.done'))
+    expect(page.locator('.done .task-card')).to_have_count(3)
+    ok('Drag Build navigation to Done')
+    page.get_by_role('link',name='Dashboard',exact=True).click()
+    expect(page.locator('.hero')).to_contain_text('56%')
+    expect(page.locator('.progress-row').first).to_contain_text('75%')
+    page.reload()
+    expect(page.locator('.hero')).to_contain_text('56%')
+    capture('Progress')
+    ok('Dashboard shows 5 of 9, Summit 3 of 4, refresh kept 56%')
+    button('Complete Lay out the first chapter').click()
+    expect(page.locator('.hero')).to_contain_text('67%')
+    ok('Dashboard one-click completion')
+    openpath('/projects')
+    button('New project').click()
+    page.get_by_role('textbox',name='Project name').fill('summit website')
+    button('Create project').click()
+    expect(page.get_by_role('alert')).to_contain_text('already exists')
+    page.keyboard.press('Escape')
+    expect(page.get_by_role('dialog')).to_have_count(0)
+    expect(page.locator('.project-card')).to_have_count(3)
+    ok('Duplicate rejected with no project added, Escape closes editor')
+    button('New project').click()
+    page.get_by_role('textbox',name='Project name').fill('X'*80)
+    page.get_by_role('textbox',name='Description').fill('Y'*240)
+    button('Create project').click()
+    expect(page.locator('.project-card')).to_have_count(4)
+    for route in ['/projects','/','/tasks']:
+        openpath(route)
+        for w in [320,360,390,600,780,820,821,1024,1041,1171,1366,1440]:
+            page.set_viewport_size({'width':w,'height':844})
+            assert fit(),(route,w,page.evaluate("Array.from(document.querySelectorAll('*')).filter(e=>e.getBoundingClientRect().right>innerWidth+1).map(e=>[e.tagName,e.className]).slice(0,10)"))
+        ok('No horizontal overflow at 12 widths, 320–1440 px with a long project name on '+route)
+    page.set_viewport_size({'width':390,'height':844})
+    button('New task').click()
+    page.get_by_role('textbox',name='Task title').fill('Review the trail map')
+    page.get_by_role('dialog').get_by_role('combobox',name='Project').select_option('p3')
+    assert fit()
+    capture('New-task-mobile')
+    button('Create task').click()
+    expect(page.locator('.task-card')).to_have_count(10)
+    page.get_by_role('combobox',name='Status for Review the trail map').select_option('in_progress')
+    expect(page.locator('.lane.in_progress')).to_contain_text('Review the trail map')
+    page.reload()
+    expect(page.locator('.lane.in_progress')).to_contain_text('Review the trail map')
+    ok('Phone view creation, status change and reload')
+    assert not results['errors'],results['errors']
+    b.close()
+results['result']='PASS'
+(out/'interaction.json').write_text(json.dumps(results,indent=2))

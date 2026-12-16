@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="555" viewBox="0 0 1260 555" role="img" aria-labelledby="desc">
+<desc id="desc">Three React containers pass props to their views. Forms and hooks dispatch thunks, which call the injected mock API and send actions to the Redux store. The API saves the workspace in localStorage. Selectors read the project and task slices to supply records and progress to the UI.</desc>
+<rect width="1260" height="555" fill="white"/>
+<g font-family="Liberation Sans, Arial, sans-serif">
+<rect x="1" y="1" width="1258" height="131" rx="13" fill="#132e32" stroke="none" stroke-width="1.5"/>
+<text x="27" y="53" font-size="30" font-weight="700" fill="white" text-anchor="start">Projects</text>
+<text x="392" y="52" font-size="22" font-weight="400" fill="#b4ddd0" text-anchor="end">/projects</text>
+<text x="27" y="97" font-size="22" font-weight="400" fill="#e0f0eb" text-anchor="start">ProjectsContainer  →  ProjectList</text>
+<path d="M420 22 V111" fill="none" stroke="#52706b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="447" y="53" font-size="30" font-weight="700" fill="white" text-anchor="start">Task board</text>
+<text x="812" y="52" font-size="22" font-weight="400" fill="#b4ddd0" text-anchor="end">/tasks</text>
+<text x="447" y="97" font-size="22" font-weight="400" fill="#e0f0eb" text-anchor="start">TasksContainer  →  TaskList</text>
+<path d="M840 22 V111" fill="none" stroke="#52706b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="867" y="53" font-size="30" font-weight="700" fill="white" text-anchor="start">Dashboard</text>
+<text x="1232" y="52" font-size="22" font-weight="400" fill="#b4ddd0" text-anchor="end">/</text>
+<text x="867" y="97" font-size="22" font-weight="400" fill="#e0f0eb" text-anchor="start">AnalyticsContainer  →  AnalyticsView</text>
+<path d="M55 137 l0 72" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48.0 199.0 L55 209 l7.0 -10.0" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="180" font-size="22" font-weight="700" fill="#c74622" text-anchor="start">Forms and hooks dispatch</text>
+<path d="M1204 209 l0 -72" fill="none" stroke="#176659" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1211.0 147.0 L1204 137 l-7.0 10.0" fill="none" stroke="#176659" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1185" y="180" font-size="22" font-weight="700" fill="#176659" text-anchor="end">Containers read results</text>
+<rect x="2" y="214" width="372" height="140" rx="13" fill="#edf5ef" stroke="#cbded3" stroke-width="1.5"/>
+<text x="23" y="256" font-size="27" font-weight="700" fill="#176659" text-anchor="start">Async thunks</text>
+<text x="23" y="294" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">Load projects and tasks.</text>
+<text x="23" y="323" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">Submit edits and status changes.</text>
+<path d="M382 284 l52 0" fill="none" stroke="#176659" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424.0 291.0 L434 284 l-10.0 -7.0" fill="none" stroke="#176659" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="444" y="214" width="372" height="140" rx="13" fill="#edf5ef" stroke="#cbded3" stroke-width="1.5"/>
+<text x="465" y="256" font-size="27" font-weight="700" fill="#176659" text-anchor="start">Redux Toolkit store</text>
+<text x="465" y="294" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">Project and task slices track</text>
+<text x="465" y="323" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">their own requests and data.</text>
+<path d="M824 284 l52 0" fill="none" stroke="#176659" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M866.0 291.0 L876 284 l-10.0 -7.0" fill="none" stroke="#176659" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="886" y="214" width="372" height="140" rx="13" fill="#edf5ef" stroke="#cbded3" stroke-width="1.5"/>
+<text x="907" y="256" font-size="27" font-weight="700" fill="#176659" text-anchor="start">Selectors</text>
+<text x="907" y="294" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">selectAnalytics derives counts</text>
+<text x="907" y="323" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">and progress from both slices.</text>
+<path d="M55 360 l0 69" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48.0 419.0 L55 429 l7.0 -10.0" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62.0 370.0 L55 360 l-7.0 10.0" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="74" y="402" font-size="22" font-weight="700" fill="#c74622" text-anchor="start">API calls and responses</text>
+<rect x="2" y="434" width="557" height="119" rx="13" fill="#fbf6ed" stroke="#e6dccc" stroke-width="1.5"/>
+<rect x="701" y="434" width="557" height="119" rx="13" fill="#fbf6ed" stroke="#e6dccc" stroke-width="1.5"/>
+<text x="25" y="481" font-size="27" font-weight="700" fill="#132e32" text-anchor="start">Injected mock API</text>
+<text x="25" y="520" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">makeStore passes the API to each thunk.</text>
+<text x="724" y="481" font-size="27" font-weight="700" fill="#132e32" text-anchor="start">Browser storage</text>
+<text x="724" y="520" font-size="22" font-weight="400" fill="#132e32" text-anchor="start">localStorage holds one workspace per origin.</text>
+<path d="M570 498 l120 0" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680.0 505.0 L690 498 l-10.0 -7.0" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M580.0 491.0 L570 498 l10.0 7.0" fill="none" stroke="#c74622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g></svg>

@@ -1,0 +1,45 @@
+{
+  "checks": [
+    "Summit opens its own four tasks",
+    "Empty search and clear",
+    "Drag Build navigation to Done",
+    "Dashboard shows 5 of 9, Summit 3 of 4, refresh kept 56%",
+    "Dashboard one-click completion",
+    "Duplicate rejected with no project added, Escape closes editor",
+    "No horizontal overflow at 12 widths, 320\u20131440 px with a long project name on /projects",
+    "No horizontal overflow at 12 widths, 320\u20131440 px with a long project name on /",
+    "No horizontal overflow at 12 widths, 320\u20131440 px with a long project name on /tasks",
+    "Phone view creation, status change and reload"
+  ],
+  "shots": [
+    {
+      "file": "Summit.png",
+      "route": "http://127.0.0.1:4173/tasks?project=p1",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "05f5334c05ae6419a11e28ca0736b78fbb02f04d7d646fffd5ad6d5275822f0b"
+    },
+    {
+      "file": "Progress.png",
+      "route": "http://127.0.0.1:4173/",
+      "size": {
+        "width": 1440,
+        "height": 900
+      },
+      "sha256": "8ccf00df1054aede212d2ec050471277f129be6275cc0388cb8460591258f136"
+    },
+    {
+      "file": "New-task-mobile.png",
+      "route": "http://127.0.0.1:4173/tasks",
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "sha256": "1ae957ad9121cae2079b490fcf1c3f074ca1b7879907a60ef609655043da529b"
+    }
+  ],
+  "errors": [],
+  "result": "PASS"
+}

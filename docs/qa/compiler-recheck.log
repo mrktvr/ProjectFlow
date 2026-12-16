@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> projectflow-a1@0.2.0 test:offline
+> node tests/offline-check.cjs
+
+✔ seed data and analytics are consistent (7.956592ms)
+✔ create project and task, then complete task; results persist in the same API instance (7.111165ms)
+✔ controlled read failures reject and a normal retry recovers (4.99778ms)
+✔ blank and duplicate project names and oversized descriptions are rejected (6.469922ms)
+✔ invalid task and project references do not mutate stored records (7.4521ms)
+✔ returned entities are isolated from the mock database (13.394791ms)
+✔ analytics handles empty dataset and projects without tasks (0.247524ms)
+✔ independent API instances start from the original seed (3.773873ms)
+✔ invalid deadlines, priorities and update targets never change existing records (9.510207ms)
+✔ a saved empty workspace stays empty on reload (22.774486ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2008.012772

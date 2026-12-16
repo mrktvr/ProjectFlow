@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.local
+*.log
+
+!docs/verification.log
+!docs/qa/*.log
+
+pfproof/
+__pycache__/

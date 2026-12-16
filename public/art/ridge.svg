@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="245" viewBox="0 0 520 245">
+<title>Late afternoon in the high country</title>
+<defs>
+<path id="fir" d="M0-100l-2 14-3 8 3-1-6 12 4-1-5 9 3-1-7 10 6-2-5 7 4-1-10 12 8-3-4 7 2-1-10 11 9-3-5 8 6-2-9 10 10-3-3 4L-2-10-1 0h3v-10l13 3-3-4 10 2-9-10 8 3-11-15 6 2-6-8 8 2-11-16 6 2-9-14 5 2-6-11 4 1-5-10 3 1-4-9Z"/>
+<path id="cedar" d="M0-100l-1 10-4 11 3-1-5 12 4-2-2 6-6 8 5-1-9 11 6-2-3 5 4-1-9 11 7-2-4 6 4-1-8 8 7-2-4 8 8-2-8 8 9-2-1 3 5-2L-1 0h2v-11l12 3-4-6 10 2-12-13 9 2-8-11 10 3-10-11 4 1-6-9 7 3-10-15 5 2-4-9 3 1-5-12 3 1-4-10Z"/>
+<path id="flight" d="M-12-2Q-5-3 0 1Q4-5 13-5Q3-2 0 4Q-3 0-12-2"/>
+<pattern id="paper" width="71" height="61" patternUnits="userSpaceOnUse">
+<path fill="none" d="M6 59h1M1 52h1M4 43h2M28 31h1M37 13h1M11 11h3M22 1h3M6 32h3M63 0h1M44 17h3M68 14h1M9 1h2M70 2h2M10 23h2M62 0h3M40 21h1M70 30h2M27 42h1M22 24h1M53 8h1M18 28h2M15 28h3M70 2h2M9 9h2M50 55h1M65 50h3M6 1h3M63 28h1M8 16h1M45 13h3M25 7h1M70 26h3M15 13h1M54 13h3M51 51h1M29 27h1M25 34h1M40 60h2M26 52h3M7 37h2M8 58h3M47 6h1M12 21h3M9 23h3M55 37h2M28 6h2M39 23h3M19 52h2M6 25h2M35 2h1M40 55h3M13 35h3M27 33h1M51 40h1M8 4h2M48 0h2M67 27h3M16 26h2M15 3h2M48 3h2M64 21h1M70 53h1M65 57h2M21 21h3M36 27h1M40 51h2M62 14h1M55 49h1M22 19h2M25 59h3M46 7h3M45 23h3M41 43h2M10 9h1M41 34h2M30 57h3M34 5h3M58 10h1M23 52h2M49 43h2M38 11h3M23 53h3M28 24h3M3 29h2M30 9h3M45 54h2M34 30h3M27 37h1M33 18h2M9 36h3M64 58h1M31 42h2M46 47h2M12 11h2M40 54h1M0 33h1M31 52h2M29 31h2M37 46h2M11 8h1M41 27h2M53 29h1M20 60h3M46 10h2M62 4h1" stroke="#063137" stroke-width=".75" opacity=".085"/>
+<path fill="none" d="M31 47h3M39 42h3M63 60h3M68 18h1M7 19h2M43 48h2M38 29h3M50 7h2M33 51h1M28 44h2M62 35h1M1 23h2M64 5h3M1 12h2M22 30h2M0 60h2M40 13h2M54 36h3M56 28h2M13 41h1M12 46h3M4 57h2M48 18h3M65 0h1M53 29h2M48 47h1M49 4h3M65 44h1M53 12h1M27 45h1M29 30h1M18 44h1M69 16h2M24 43h1M4 59h2M59 56h2M58 42h2M51 39h2M38 27h1M44 18h1M17 57h1M49 49h3M46 51h1M68 49h2M40 60h1M10 3h3M15 27h1M11 52h1M17 16h3M21 30h1M3 27h3M57 6h1M42 54h1M33 42h1M55 32h1M4 59h1M3 60h1M26 49h3M18 60h3M24 36h1M11 30h3M17 32h2M44 59h1M44 17h3M22 18h3M68 49h2M29 39h3M27 6h3M69 47h1M48 20h1M38 48h2M4 21h2M62 14h2M2 28h3M47 5h3M45 18h2M39 3h2M44 10h3M67 59h1M38 11h3M54 19h1M30 25h1M66 2h1M41 14h1M12 47h3M33 4h3M39 24h3M45 3h2M29 14h3M28 55h1M63 44h1M50 15h2M58 19h1M26 53h1M35 39h2M31 14h1M36 1h2M54 42h3M16 54h2M25 11h1M50 42h2M8 34h1M32 37h1M48 56h2M24 26h1" stroke="#fff9dc" stroke-width=".75" opacity=".085"/>
+</pattern>
+<linearGradient id="sky" x2="0" y2="1">
+<stop offset="0%" stop-color="#f1c18b"/>
+<stop offset="100%" stop-color="#fff2c8"/>
+</linearGradient>
+<linearGradient id="sun" x2="0" y2="1">
+<stop offset="0%" stop-color="#d84e2a"/>
+<stop offset="100%" stop-color="#f78441"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="520" height="245" fill="url(#sky)"/>
+<circle cx="147" cy="105" r="73" fill="url(#sun)"/>
+<path fill="#fff3cf" d="M-3 90l22-7 8 1q20-15 42-8l19 10 55 4-64 2 28 3H0ZM224 77l14-4 11 1 16-2 17 5h-31ZM314 68l42-5 19-3 7-4 18 2q11-9 30-11 20-5 38 9l34 1 20 6-26 3-31-2-58 4ZM56 53l14-1 26 1Z"/>
+<g transform="translate(-648 5)">
+<path fill="#becfbe" d="M471 217l41-16 45-25 29 2 29-13 10 2 33-17 9 2 26-15 8 4 24-10 70 22 89 37 79-24 136-52 16 8 35-21 9 4 24-7 43 21 35 10 60 88Z"/>
+<path fill="#92b6ad" d="M493 240l43-29 39-6 74-31 27-3 21-18 14-1 36-35 15 11 33 4 59 44 74 33 31 5 105-55 58-37 19 8 35-6 59-44 29-7 29 113Z"/>
+<path fill="#478783" d="M515 242l69-20 56-22 41-30 14-4 32-26 11 5 21-17 21-12 15 6 12 12 21 8 35 33 18 33Z"/>
+<path fill="#f7efd9" d="M686 169l41-29 11 5 21-17 21-12 15 6 12 12 21 8 18 16-23-13-4 2-21-11 10 16-25-19-4 4-6-1-17 12 5-8-24 16 3-7-7 1-6-5-19 16 7-10Z"/>
+<path fill="#2a686a" d="M780 116l15 6 12 12 21 8 35 33 18 33-93-18 16-3-31-22-19 4 20-14-7-3 15-10-5-5 4-4 19 14-11-13 13 6-16-16Z"/>
+<path fill="#72a29a" d="M652 193l75-53-15 17 7-2-25 20 16-4-28 21ZM713 179l41-24 15-16-12 18-22 18Z"/>
+<path fill="#35777a" d="M625 222l73-18 50-27 44-12 44-29 17-17 13-4 22-29 18-10 29-39 12 7 10 15 10 2 19 24 20 10 19 18 14 19 12 3 16 12 48 19 98 30v34Z"/>
+<path fill="#f8edd1" d="M718 198l30-21 44-12 44-29 17-17 13-4 22-29 18-10 29-39 12 7 10 15 10 2 19 24 20 10 19 18 14 19 12 3 16 12 48 19-49-11-28-15-12 1-15-9 6 13-35-23 6 14-14-8 2 11-15-25 4 20-18-32-13 1-11 16 2-19-18 19-9 4-10 11-4-6-21 14 10-18-39 28 17-23-25 17 4-8-14 7-10 12-23 9-8 8-15 2-35 18Z"/>
+<path fill="#194e57" d="M935 37l12 7 10 15 10 2 19 24 20 10 19 18 14 19 12 3 16 12 48 19 98 30v27H908l37-21 46-5-49-37-14 2-8-12-23-5 20-24-14 4 24-36-7 1 17-27-5-13Z"/>
+<path fill="#88b3a4" d="M935 37l12 7 10 15 10 2 19 24 20 10 19 18 14 19 12 3 16 12-29-9-27-20-14-6-15-16-13-2 16 18-26-17 2 11-9-16 3-17-6-12 1 21-9-19 1-11Z"/>
+<path fill="#366f70" d="M946 60l13 17 17 14-10-1 9 18-13-10 2 23-16-32Zm31 52 20 6 31 24-9-3 29 18-41-14-8-8Zm-41-21-13 15-3 11 16-6-12 16 4 5-10 10 23-10-9-4 9-8-5-2 9-12Z"/>
+<path fill="#f9ebcd" d="M935 37l12 7 10 15 10 2 19 24 20 10 19 18-21-14-22-7-11-10 15 8-21-24-5 1 6 13-16-16 2 7Z"/>
+<path fill="#9cc0ac" d="M935 37l-12 44-14 19 7-16-29 28 7-15-9 2-16 22 8-4-22 22 18-14-28 39 36-29-19 25 16-5 24-32-7 3 12-15-18 8 32-28-8 19 14-21-7 1 17-27-5-13ZM812 168l35-27-12 19 8-2-17 15 2-10Z"/>
+<path fill="#fdf2d5" d="M916 76l14-21-9 30-4 6 3-13-13 12Zm-21 36-9 15 7-4-25 19 20-27Z"/>
+<path fill="#2e6e70" d="M773 191l42-20 18-6 22-21-20 25 26-11 28-26-10 16 15-6-4 11 17-14-4 12 22 6 18 2 33 27 49 19-183-2Z"/>
+<path fill="#316969" d="M928 209l47-30 33-6 36-28 36-14 15-21 24-14 25-30 27 17 14 24 21 11v104Z"/>
+<path fill="#f2dfb8" d="M976 180l68-35 36-14 15-21 24-14 25-30 27 17 14 24 17 10-33-14-17-19-14 8-14 16-2-5-18 19 8-13-22 18 7-1-36 23 5-7-20 10-11 4-14 11Z"/>
+<path fill="#163f48" d="M1144 66l27 17 14 24 20 11v98l-83-19-37-35 30-23-7 2 28-21 13 6-4-18 11 8-14-26 10 5Z"/>
+<path fill="#57908a" d="M903 196l43-17 31-3 57-28-35 28 22-7 51-31 39-14-32 25-2 7-12-1-21 19 22-5 14-10 19-3-24 19 25-8-29 28Z"/>
+</g>
+<g fill="#163f40" transform="translate(367 41) scale(0.84)">
+<use xlink:href="#flight" transform="translate(0 0) scale(1 1)"/>
+<use xlink:href="#flight" transform="translate(-28 18) scale(0.68 0.68)"/>
+<use xlink:href="#flight" transform="translate(26 12) scale(0.47 0.47)"/>
+<use xlink:href="#flight" transform="translate(-42 6) scale(0.39 0.39)"/>
+</g>
+<path fill="#477c71" d="M-4 147l51 26 80 18 96 15 142-46 24 8 65-23 89 7v105H0Z"/>
+<path fill="#23615c" d="M-4 142l80 42 84 9 37 19 77 12-29 26H0ZM195 235l90-28 57-6 52-19 125-32 29 94-139 8Z"/>
+<path fill="#23615c" d="M295 206l2-8 2 8 299 205l2-8 2 8 303 204l2-9 2 9 307 204l2-9 2 9 311 203l2-6 2 6 315 202l2-8 2 8 319 201l2-5 2 5 323 200l2-3 2 3 327 199l2-5 2 5 331 198l2-8 2 8 335 197l2-4 2 4 339 196l2-9 2 9 343 196l2-4 2 4 347 195l2-8 2 8 351 194l2-9 2 9 355 193l2-5 2 5 359 192l2-5 2 5 363 191l2-8 2 8 367 190l2-9 2 9 371 189l2-4 2 4 375 188l2-6 2 6 379 188l2-5 2 5 383 187l2-6 2 6 387 186l2-4 2 4 391 185l2-4 2 4 395 184l2-7 2 7 399 183l2-5 2 5 403 182l2-4 2 4 407 181l2-7 2 7 411 180l2-9 2 9 415 180l2-4 2 4 419 179l2-6 2 6 423 178l2-4 2 4 427 177l2-5 2 5 431 176l2-6 2 6 435 175l2-6 2 6 439 174l2-6 2 6 443 173l2-3 2 3 447 172l2-9 2 9 451 172l2-6 2 6 455 171l2-4 2 4 459 170l2-8 2 8 463 169l2-9 2 9 467 168l2-5 2 5 471 167l2-4 2 4 475 166l2-6 2 6 479 165l2-6 2 6 483 164l2-4 2 4 487 164l2-6 2 6 491 163l2-3 2 3 495 162l2-7 2 7 499 161l2-4 2 4 503 160l2-4 2 4 507 159l2-7 2 7 511 158l2-4 2 4 515 157l2-7 2 7 519 156l2-6 2 6 L520 162 295 212Z"/>
+<g fill="#23615c">
+<use xlink:href="#fir" transform="translate(0 161) scale(0.178 0.248)"/>
+<use xlink:href="#cedar" transform="translate(2.8 161.9) scale(0.195 0.169)"/>
+<use xlink:href="#cedar" transform="translate(6 162.9) scale(0.093 0.136)"/>
+<use xlink:href="#cedar" transform="translate(12 164.7) scale(0.271 0.219)"/>
+<use xlink:href="#fir" transform="translate(17 166.3) scale(0.239 0.212)"/>
+<use xlink:href="#cedar" transform="translate(23.5 168.3) scale(0.287 0.238)"/>
+<use xlink:href="#fir" transform="translate(27.7 169.6) scale(0.212 0.239)"/>
+<use xlink:href="#fir" transform="translate(34.4 171.7) scale(0.206 0.195)"/>
+<use xlink:href="#cedar" transform="translate(37.4 172.6) scale(0.199 0.258)"/>
+<use xlink:href="#fir" transform="translate(40.3 173.5) scale(0.299 0.284)"/>
+<use xlink:href="#cedar" transform="translate(48.7 176.1) scale(0.157 0.191)"/>
+<use xlink:href="#fir" transform="translate(58.3 179.1) scale(0.157 0.162)"/>
+<use xlink:href="#fir" transform="translate(65.6 181.3) scale(0.327 0.281)"/>
+<use xlink:href="#fir" transform="translate(71.6 183.2) scale(0.328 0.282)"/>
+<use xlink:href="#cedar" transform="translate(73.9 183.9) scale(0.299 0.247)"/>
+<use xlink:href="#cedar" transform="translate(82.7 186.6) scale(0.131 0.193)"/>
+<use xlink:href="#fir" transform="translate(86.5 187.8) scale(0.151 0.186)"/>
+<use xlink:href="#cedar" transform="translate(90.8 189.1) scale(0.216 0.17)"/>
+<use xlink:href="#fir" transform="translate(99.9 192) scale(0.238 0.192)"/>
+<use xlink:href="#fir" transform="translate(109.5 194.9) scale(0.205 0.157)"/>
+<use xlink:href="#cedar" transform="translate(113.2 196.1) scale(0.181 0.153)"/>
+<use xlink:href="#fir" transform="translate(120.7 198.4) scale(0.143 0.136)"/>
+<use xlink:href="#cedar" transform="translate(129.5 201.2) scale(0.185 0.217)"/>
+<use xlink:href="#fir" transform="translate(133.2 202.3) scale(0.327 0.279)"/>
+</g>
+<path fill="#123f3e" d="M0 177l56 19 23 1 39 16 59 7 57 18 41 6H0ZM196 245l55-15 36-7 6 2 72-15 4-7 153-41v91Z"/>
+<g fill="#123f3e">
+<use xlink:href="#cedar" transform="translate(303 231) scale(0.27 0.294)"/>
+<use xlink:href="#fir" transform="translate(312.7 228.7) scale(0.519 0.431)"/>
+<use xlink:href="#cedar" transform="translate(323.2 226.2) scale(0.193 0.228)"/>
+<use xlink:href="#fir" transform="translate(333.9 223.7) scale(0.274 0.276)"/>
+<use xlink:href="#fir" transform="translate(340.7 222.1) scale(0.189 0.268)"/>
+<use xlink:href="#fir" transform="translate(347 220.6) scale(0.16 0.224)"/>
+<use xlink:href="#fir" transform="translate(355.5 218.6) scale(0.283 0.227)"/>
+<use xlink:href="#cedar" transform="translate(362.6 216.9) scale(0.24 0.217)"/>
+<use xlink:href="#cedar" transform="translate(370 215.1) scale(0.472 0.371)"/>
+<use xlink:href="#cedar" transform="translate(376.4 213.6) scale(0.234 0.219)"/>
+<use xlink:href="#cedar" transform="translate(380.5 212.6) scale(0.279 0.237)"/>
+<use xlink:href="#cedar" transform="translate(386 211.3) scale(0.368 0.304)"/>
+<use xlink:href="#cedar" transform="translate(390 210.4) scale(0.472 0.39)"/>
+<use xlink:href="#fir" transform="translate(398 208.5) scale(0.303 0.268)"/>
+<use xlink:href="#cedar" transform="translate(408.8 205.9) scale(0.254 0.337)"/>
+<use xlink:href="#fir" transform="translate(415.4 204.4) scale(0.255 0.203)"/>
+<use xlink:href="#cedar" transform="translate(422 202.8) scale(0.375 0.381)"/>
+<use xlink:href="#cedar" transform="translate(425 202.1) scale(0.3 0.313)"/>
+<use xlink:href="#cedar" transform="translate(433.7 200) scale(0.29 0.38)"/>
+<use xlink:href="#cedar" transform="translate(437.2 199.2) scale(0.197 0.23)"/>
+<use xlink:href="#cedar" transform="translate(449.8 196.2) scale(0.421 0.438)"/>
+<use xlink:href="#fir" transform="translate(454.7 195) scale(0.405 0.323)"/>
+<use xlink:href="#cedar" transform="translate(465.2 192.5) scale(0.277 0.25)"/>
+<use xlink:href="#cedar" transform="translate(473.5 190.6) scale(0.305 0.266)"/>
+<use xlink:href="#fir" transform="translate(482.7 188.4) scale(0.266 0.273)"/>
+<use xlink:href="#fir" transform="translate(491.8 186.2) scale(0.282 0.326)"/>
+<use xlink:href="#cedar" transform="translate(495.9 185.3) scale(0.25 0.323)"/>
+<use xlink:href="#fir" transform="translate(504.4 183.3) scale(0.428 0.439)"/>
+<use xlink:href="#fir" transform="translate(513.6 181.1) scale(0.288 0.222)"/>
+</g>
+<g fill="#123f3e">
+<use xlink:href="#fir" transform="translate(0 194) scale(0.514 0.469)"/>
+<use xlink:href="#cedar" transform="translate(8.5 195.9) scale(0.242 0.356)"/>
+<use xlink:href="#fir" transform="translate(14.4 197.1) scale(0.437 0.373)"/>
+<use xlink:href="#cedar" transform="translate(25.1 199.5) scale(0.235 0.239)"/>
+<use xlink:href="#cedar" transform="translate(28.6 200.2) scale(0.388 0.481)"/>
+<use xlink:href="#fir" transform="translate(36.1 201.8) scale(0.286 0.428)"/>
+<use xlink:href="#cedar" transform="translate(43.9 203.5) scale(0.492 0.444)"/>
+<use xlink:href="#fir" transform="translate(56.4 206.2) scale(0.355 0.376)"/>
+<use xlink:href="#cedar" transform="translate(64.2 207.9) scale(0.395 0.46)"/>
+<use xlink:href="#fir" transform="translate(69.3 209) scale(0.18 0.217)"/>
+<use xlink:href="#cedar" transform="translate(77.9 210.9) scale(0.308 0.239)"/>
+<use xlink:href="#cedar" transform="translate(83.3 212.1) scale(0.287 0.306)"/>
+<use xlink:href="#cedar" transform="translate(87.4 213) scale(0.31 0.373)"/>
+<use xlink:href="#fir" transform="translate(96.3 214.9) scale(0.336 0.431)"/>
+<use xlink:href="#fir" transform="translate(103.3 216.4) scale(0.313 0.425)"/>
+<use xlink:href="#cedar" transform="translate(107 217.2) scale(0.412 0.5)"/>
+<use xlink:href="#fir" transform="translate(111.3 218.1) scale(0.218 0.29)"/>
+<use xlink:href="#fir" transform="translate(121.6 220.4) scale(0.338 0.347)"/>
+<use xlink:href="#cedar" transform="translate(131.1 222.4) scale(0.157 0.233)"/>
+<use xlink:href="#fir" transform="translate(139.6 224.3) scale(0.33 0.359)"/>
+<use xlink:href="#cedar" transform="translate(142.6 225) scale(0.294 0.39)"/>
+<use xlink:href="#cedar" transform="translate(147.6 226) scale(0.541 0.492)"/>
+<use xlink:href="#fir" transform="translate(152.6 227.1) scale(0.467 0.364)"/>
+<use xlink:href="#cedar" transform="translate(159.8 228.7) scale(0.55 0.475)"/>
+<use xlink:href="#cedar" transform="translate(164.8 229.8) scale(0.186 0.228)"/>
+<use xlink:href="#fir" transform="translate(175.4 232.1) scale(0.507 0.47)"/>
+</g>
+<g fill="#123f3e">
+<use xlink:href="#fir" transform="translate(7 204) scale(1.179 1.31)"/>
+<use xlink:href="#fir" transform="translate(33 206) scale(0.801 0.89)"/>
+<use xlink:href="#cedar" transform="translate(66 222) scale(0.603 0.67)"/>
+<use xlink:href="#fir" transform="translate(127 233) scale(0.486 0.54)"/>
+<use xlink:href="#fir" transform="translate(399 235) scale(0.783 0.87)"/>
+<use xlink:href="#cedar" transform="translate(438 235) scale(0.747 0.83)"/>
+<use xlink:href="#cedar" transform="translate(472 218) scale(1.107 1.23)"/>
+<use xlink:href="#fir" transform="translate(509 211) scale(1.467 1.63)"/>
+</g>
+<path fill="#123f3e" d="M165 222L241 236 340 218 295 245H0v-8L131 223Z"/>
+<path fill="#123f3e" d="M0 238H520V246H0Z"/>
+<rect x="0" y="0" width="520" height="245" fill="url(#paper)"/>
+</svg>
