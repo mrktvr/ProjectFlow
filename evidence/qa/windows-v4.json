@@ -1,0 +1,90 @@
+{
+  "node": "v24.16.0",
+  "platform": "win32",
+  "date": "2026-12-22T11:37:33.229Z",
+  "audits": {
+    "app-candidate": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "issues": []
+    },
+    "runtime-candidate": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "issues": []
+    },
+    "lab-candidate": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "issues": []
+    }
+  },
+  "checks": {
+    "install-baseline": "PASS",
+    "install-optimized": "PASS",
+    "install-lab": "PASS",
+    "labImports": "PASS"
+  },
+  "versions": {
+    "candidate-baseline": {
+      "sha256": "7613b5ff15466e97a26fcb877d2c434bacbf89a0837494647e81538b70915301",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.3.8"
+      },
+      "deprecated": []
+    },
+    "candidate-optimized": {
+      "sha256": "7613b5ff15466e97a26fcb877d2c434bacbf89a0837494647e81538b70915301",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.3.8"
+      },
+      "deprecated": []
+    },
+    "candidate-lab": {
+      "sha256": "ac37e55bcca45596107e62d35ae4f6818cfc5f25896dbc475403104886194201",
+      "direct": {
+        "lighthouse": "13.9.1",
+        "playwright-core": "1.66.1"
+      },
+      "deprecated": []
+    }
+  },
+  "errors": [
+    "The expression evaluated to a falsy value:",
+    "The expression evaluated to a falsy value:"
+  ]
+}

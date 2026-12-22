@@ -1,0 +1,15 @@
+Windows PowerShell 5.1 | ProjectFlow v4.1 | 22 December 2026
+Student-supplied console excerpt. Local paths omitted.
+
+node .\ProjectFlow-Audit.mjs --offline-tests
+install-baseline
+domain-baseline
+test-baseline
+build-baseline
+install-optimized
+domain-optimized
+test-optimized
+build-optimized
+Offline tests only. No new audit.
+
+The transcript showed no failure messages. The helper reports failed npm processes to stderr and stops the remaining steps for that application. The final summary path is printed even on failure. The Windows exit code, per-test counts and offline JSON were not supplied. The Linux run independently verified 15 passing tests per application.

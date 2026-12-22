@@ -1,0 +1,647 @@
+{
+  "version": 5,
+  "dataForRoots": [
+    {
+      "commitData": [
+        {
+          "changeDescriptions": null,
+          "duration": 592.7,
+          "effectDuration": 0,
+          "fiberActualDurations": [
+            [
+              9,
+              0.1
+            ],
+            [
+              10,
+              0.3
+            ],
+            [
+              8,
+              0.7
+            ],
+            [
+              11,
+              591.2
+            ],
+            [
+              12,
+              0.3
+            ],
+            [
+              7,
+              592.7
+            ]
+          ],
+          "fiberSelfDurations": [
+            [
+              9,
+              0.1
+            ],
+            [
+              10,
+              0.1
+            ],
+            [
+              8,
+              0.3
+            ],
+            [
+              11,
+              502.5
+            ],
+            [
+              12,
+              0.2
+            ],
+            [
+              7,
+              0.5
+            ]
+          ],
+          "passiveEffectDuration": 0,
+          "priorityLevel": "Immediate",
+          "timestamp": 5737.900000095367,
+          "updaters": [
+            {
+              "displayName": "TasksContainer",
+              "id": 7,
+              "key": null,
+              "env": null,
+              "stack": [
+                [
+                  "App",
+                  "http://127.0.0.1:5173/src/app/App.tsx",
+                  144,
+                  27,
+                  30,
+                  8,
+                  false
+                ]
+              ],
+              "type": 5,
+              "hocDisplayNames": null,
+              "compiledWithForget": false
+            }
+          ]
+        },
+        {
+          "changeDescriptions": null,
+          "duration": 407.6,
+          "effectDuration": 0,
+          "fiberActualDurations": [
+            [
+              9,
+              0
+            ],
+            [
+              10,
+              0.1
+            ],
+            [
+              8,
+              0.3
+            ],
+            [
+              11,
+              406.4
+            ],
+            [
+              12,
+              0.2
+            ],
+            [
+              7,
+              407.6
+            ],
+            [
+              14,
+              0.1
+            ],
+            [
+              13,
+              0.2
+            ]
+          ],
+          "fiberSelfDurations": [
+            [
+              9,
+              0
+            ],
+            [
+              10,
+              0.1
+            ],
+            [
+              8,
+              0.2
+            ],
+            [
+              11,
+              321.3
+            ],
+            [
+              12,
+              0.2
+            ],
+            [
+              7,
+              0.6
+            ],
+            [
+              14,
+              0
+            ],
+            [
+              13,
+              0.1
+            ]
+          ],
+          "passiveEffectDuration": 0,
+          "priorityLevel": "Immediate",
+          "timestamp": 7314.200000047684,
+          "updaters": [
+            {
+              "displayName": "TasksContainer",
+              "id": 7,
+              "key": null,
+              "env": null,
+              "stack": [
+                [
+                  "App",
+                  "http://127.0.0.1:5173/src/app/App.tsx",
+                  144,
+                  27,
+                  30,
+                  8,
+                  false
+                ]
+              ],
+              "type": 5,
+              "hocDisplayNames": null,
+              "compiledWithForget": false
+            },
+            {
+              "displayName": "AnalyticsContainer",
+              "id": 13,
+              "key": null,
+              "env": null,
+              "stack": [
+                [
+                  "App",
+                  "http://127.0.0.1:5173/src/app/App.tsx",
+                  149,
+                  27,
+                  30,
+                  8,
+                  false
+                ]
+              ],
+              "type": 5,
+              "hocDisplayNames": null,
+              "compiledWithForget": false
+            }
+          ]
+        },
+        {
+          "changeDescriptions": null,
+          "duration": 7.3,
+          "effectDuration": 0,
+          "fiberActualDurations": [
+            [
+              15,
+              6.1
+            ],
+            [
+              16,
+              5.6
+            ],
+            [
+              4,
+              7.3
+            ]
+          ],
+          "fiberSelfDurations": [
+            [
+              15,
+              0.4
+            ],
+            [
+              16,
+              5
+            ],
+            [
+              4,
+              1.2
+            ]
+          ],
+          "passiveEffectDuration": 0,
+          "priorityLevel": "Immediate",
+          "timestamp": 11279,
+          "updaters": [
+            {
+              "displayName": "App",
+              "id": 4,
+              "key": null,
+              "env": null,
+              "stack": null,
+              "type": 5,
+              "hocDisplayNames": null,
+              "compiledWithForget": false
+            }
+          ]
+        }
+      ],
+      "displayName": "Provider",
+      "initialTreeBaseDurations": [
+        [
+          1,
+          237.70000195503235
+        ],
+        [
+          2,
+          236.20000195503235
+        ],
+        [
+          3,
+          234.50000190734863
+        ],
+        [
+          4,
+          234.40000200271606
+        ],
+        [
+          7,
+          233.10000205039978
+        ],
+        [
+          8,
+          0.2999997138977051
+        ],
+        [
+          9,
+          0.09999990463256836
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          11,
+          232.0000021457672
+        ],
+        [
+          12,
+          0.40000009536743164
+        ],
+        [
+          13,
+          0.2999999523162842
+        ],
+        [
+          14,
+          0.10000014305114746
+        ]
+      ],
+      "operations": [
+        [
+          1,
+          1,
+          0,
+          4,
+          9,
+          100,
+          4,
+          10,
+          99,
+          4,
+          8,
+          500,
+          4,
+          11,
+          572500,
+          4,
+          12,
+          299,
+          4,
+          7,
+          573800,
+          4,
+          4,
+          575100,
+          4,
+          3,
+          575200,
+          4,
+          2,
+          576900,
+          4,
+          1,
+          578400,
+          11,
+          1,
+          1,
+          0,
+          0,
+          1350000,
+          570857750
+        ],
+        [
+          1,
+          1,
+          0,
+          4,
+          9,
+          0,
+          4,
+          10,
+          100,
+          4,
+          8,
+          300,
+          4,
+          11,
+          389600,
+          4,
+          12,
+          200,
+          4,
+          7,
+          390800,
+          4,
+          14,
+          99,
+          4,
+          13,
+          200,
+          4,
+          4,
+          392000,
+          4,
+          3,
+          392100,
+          4,
+          2,
+          393800,
+          4,
+          1,
+          395300
+        ],
+        [
+          1,
+          1,
+          33,
+          18,
+          65,
+          110,
+          97,
+          108,
+          121,
+          116,
+          105,
+          99,
+          115,
+          67,
+          111,
+          110,
+          116,
+          97,
+          105,
+          110,
+          101,
+          114,
+          13,
+          65,
+          110,
+          97,
+          108,
+          121,
+          116,
+          105,
+          99,
+          115,
+          86,
+          105,
+          101,
+          119,
+          2,
+          8,
+          9,
+          10,
+          8,
+          11,
+          12,
+          7,
+          14,
+          13,
+          1,
+          15,
+          5,
+          4,
+          4,
+          1,
+          0,
+          0,
+          4,
+          15,
+          5399,
+          1,
+          16,
+          5,
+          15,
+          15,
+          2,
+          0,
+          0,
+          4,
+          16,
+          5000,
+          4,
+          4,
+          6599,
+          4,
+          3,
+          6699,
+          4,
+          2,
+          8399,
+          4,
+          1,
+          9899,
+          11,
+          1,
+          1,
+          0,
+          0,
+          1365000,
+          1065000
+        ]
+      ],
+      "rootID": 1,
+      "snapshots": [
+        [
+          1,
+          {
+            "id": 1,
+            "children": [
+              2
+            ],
+            "displayName": null,
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 11,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          2,
+          {
+            "id": 2,
+            "children": [
+              3
+            ],
+            "displayName": "Provider",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          3,
+          {
+            "id": 3,
+            "children": [
+              4
+            ],
+            "displayName": "ReactRedux.Provider",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 2,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          4,
+          {
+            "id": 4,
+            "children": [
+              7,
+              13
+            ],
+            "displayName": "App",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          7,
+          {
+            "id": 7,
+            "children": [
+              8,
+              11,
+              12
+            ],
+            "displayName": "TasksContainer",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          8,
+          {
+            "id": 8,
+            "children": [
+              9,
+              10
+            ],
+            "displayName": "LoadToolbar",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          9,
+          {
+            "id": 9,
+            "children": [],
+            "displayName": "RequestFeedback",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          10,
+          {
+            "id": 10,
+            "children": [],
+            "displayName": "RequestFeedback",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          11,
+          {
+            "id": 11,
+            "children": [],
+            "displayName": "TaskList",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          12,
+          {
+            "id": 12,
+            "children": [],
+            "displayName": "TaskForm",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          13,
+          {
+            "id": 13,
+            "children": [
+              14
+            ],
+            "displayName": "AnalyticsContainer",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ],
+        [
+          14,
+          {
+            "id": 14,
+            "children": [],
+            "displayName": "AnalyticsView",
+            "hocDisplayNames": null,
+            "key": null,
+            "type": 5,
+            "compiledWithForget": false
+          }
+        ]
+      ]
+    }
+  ]
+}

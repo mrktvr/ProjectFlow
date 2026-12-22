@@ -1,0 +1,1 @@
+{"name":"projectflow-measurements","private":true,"type":"module","dependencies":{"playwright-core":"1.55.0","lighthouse":"12.8.2"}}

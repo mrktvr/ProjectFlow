@@ -1,0 +1,46 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "fingerprint": "df15ee5225551e9975ddd16d406628232e61ca5d7805dba123c107ecf041b7c7",
+  "units": "ms",
+  "scope": "Node domain only. Filter and analytics are per-call means (20 warmups, 200 timed). API includes original timer.",
+  "samples": [
+    {
+      "parallelRead": 662.543578,
+      "filterP1": 0.17745288000000017,
+      "analytics": 0.3456317200000001,
+      "api:listProjects": 658.230502,
+      "api:listTasks": 662.280941,
+      "api:updateTaskStatus": 651.0889140000002
+    },
+    {
+      "parallelRead": 651.331723,
+      "filterP1": 0.1641339949999997,
+      "analytics": 0.3158178599999997,
+      "api:listProjects": 651.0478540000001,
+      "api:listTasks": 651.2794259999998,
+      "api:updateTaskStatus": 651.4098829999998
+    },
+    {
+      "parallelRead": 651.564253,
+      "filterP1": 0.1027900550000004,
+      "analytics": 0.2873794399999997,
+      "api:listProjects": 651.1947279999999,
+      "api:listTasks": 651.4481310000001,
+      "api:updateTaskStatus": 651.2924989999997
+    }
+  ],
+  "median": {
+    "parallelRead": 651.564253,
+    "filterP1": 0.1641339949999997,
+    "analytics": 0.3158178599999997,
+    "api:listProjects": 651.1947279999999,
+    "api:listTasks": 651.4481310000001,
+    "api:updateTaskStatus": 651.2924989999997
+  }
+}
+7210000002
+  }
+}

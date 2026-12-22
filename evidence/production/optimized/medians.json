@@ -1,0 +1,56 @@
+[
+  {
+    "step": "analytics",
+    "elapsed": 850.9000000953674,
+    "apiSpan": 652.2999999523163,
+    "outsideApi": 199.40000009536743,
+    "rows": 0,
+    "longTasks": 0,
+    "jsBytes": 228162
+  },
+  {
+    "step": "tasks",
+    "elapsed": 349.7000000476837,
+    "apiSpan": 0,
+    "outsideApi": 349.7000000476837,
+    "rows": 11,
+    "longTasks": 0,
+    "jsBytes": 234909
+  },
+  {
+    "step": "filter",
+    "elapsed": 31.100000143051147,
+    "apiSpan": 0,
+    "outsideApi": 31.100000143051147,
+    "rows": 11,
+    "longTasks": 0,
+    "jsBytes": 234909
+  },
+  {
+    "step": "reset",
+    "elapsed": 17.59999990463257,
+    "apiSpan": 0,
+    "outsideApi": 17.59999990463257,
+    "rows": 11,
+    "longTasks": 0,
+    "jsBytes": 234909
+  },
+  {
+    "step": "status",
+    "elapsed": 687.2999999523163,
+    "apiSpan": 650.6000001430511,
+    "outsideApi": 36.69999980926514,
+    "rows": 11,
+    "longTasks": 0,
+    "jsBytes": 234909
+  },
+  {
+    "step": "scroll",
+    "elapsed": 51.40000009536743,
+    "apiSpan": 0,
+    "outsideApi": 51.40000009536743,
+    "rows": 11,
+    "longTasks": 0,
+    "jsBytes": 234909
+  }
+]

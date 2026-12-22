@@ -1,0 +1,195 @@
+{
+  "chrome": "159.0.8154.59",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "samples": [
+    {
+      "step": "analytics",
+      "start": 0,
+      "end": 829.6000001430511,
+      "elapsed": 829.6000001430511,
+      "api": [
+        {
+          "name": "api:listProjects",
+          "entryType": "measure",
+          "startTime": 135.40000009536743,
+          "duration": 651.2000000476837,
+          "navigationId": 2198
+        },
+        {
+          "name": "api:listTasks",
+          "entryType": "measure",
+          "startTime": 135.70000004768372,
+          "duration": 652.4000000953674,
+          "navigationId": 2198
+        }
+      ],
+      "apiSpan": 652.7000000476837,
+      "outsideApi": 176.90000009536743,
+      "rows": 0,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+          "bytes": 228162,
+          "start": 17.200000047683716
+        }
+      ],
+      "jsBytes": 228162,
+      "longTasks": 0
+    },
+    {
+      "step": "tasks",
+      "start": 911.9000000953674,
+      "end": 1263,
+      "elapsed": 351.09999990463257,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 351.09999990463257,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+          "bytes": 228162,
+          "start": 17.200000047683716
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/TasksContainer-B2LBMg-Y.js",
+          "bytes": 5528,
+          "start": 914.1000001430511
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/LoadToolbar-CydkhQIa.js",
+          "bytes": 1219,
+          "start": 914.2999999523163
+        }
+      ],
+      "jsBytes": 234909,
+      "longTasks": 0
+    },
+    {
+      "step": "filter",
+      "start": 1348.5,
+      "end": 1379.6000001430511,
+      "elapsed": 31.100000143051147,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 31.100000143051147,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+          "bytes": 228162,
+          "start": 17.200000047683716
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/TasksContainer-B2LBMg-Y.js",
+          "bytes": 5528,
+          "start": 914.1000001430511
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/LoadToolbar-CydkhQIa.js",
+          "bytes": 1219,
+          "start": 914.2999999523163
+        }
+      ],
+      "jsBytes": 234909,
+      "longTasks": 0
+    },
+    {
+      "step": "reset",
+      "start": 1462.2000000476837,
+      "end": 1479.7999999523163,
+      "elapsed": 17.59999990463257,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 17.59999990463257,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+          "bytes": 228162,
+          "start": 17.200000047683716
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/TasksContainer-B2LBMg-Y.js",
+          "bytes": 5528,
+          "start": 914.1000001430511
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/LoadToolbar-CydkhQIa.js",
+          "bytes": 1219,
+          "start": 914.2999999523163
+        }
+      ],
+      "jsBytes": 234909,
+      "longTasks": 0
+    },
+    {
+      "step": "status",
+      "start": 1561.2000000476837,
+      "end": 2246.5,
+      "elapsed": 685.2999999523163,
+      "api": [
+        {
+          "name": "api:updateTaskStatus",
+          "entryType": "measure",
+          "startTime": 1561.7000000476837,
+          "duration": 650.9000000953674,
+          "navigationId": 2198
+        }
+      ],
+      "apiSpan": 650.9000000953674,
+      "outsideApi": 34.39999985694885,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+          "bytes": 228162,
+          "start": 17.200000047683716
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/TasksContainer-B2LBMg-Y.js",
+          "bytes": 5528,
+          "start": 914.1000001430511
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/LoadToolbar-CydkhQIa.js",
+          "bytes": 1219,
+          "start": 914.2999999523163
+        }
+      ],
+      "jsBytes": 234909,
+      "longTasks": 0
+    },
+    {
+      "step": "scroll",
+      "start": 2329.2000000476837,
+      "end": 2379.600000143051,
+      "elapsed": 50.40000009536743,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 50.40000009536743,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+          "bytes": 228162,
+          "start": 17.200000047683716
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/TasksContainer-B2LBMg-Y.js",
+          "bytes": 5528,
+          "start": 914.1000001430511
+        },
+        {
+          "name": "http://127.0.0.1:4173/assets/LoadToolbar-CydkhQIa.js",
+          "bytes": 1219,
+          "start": 914.2999999523163
+        }
+      ],
+      "jsBytes": 234909,
+      "longTasks": 0
+    }
+  ],
+  "blocks": []
+}

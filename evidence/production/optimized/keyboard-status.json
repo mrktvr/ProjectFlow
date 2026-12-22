@@ -1,0 +1,12 @@
+{
+  "homeTab": true,
+  "end": true,
+  "confirmed": 3336,
+  "persisted": true,
+  "scripts": [
+    "http://127.0.0.1:4173/assets/index-BD-HutZd.js",
+    "http://127.0.0.1:4173/assets/TasksContainer-B2LBMg-Y.js",
+    "http://127.0.0.1:4173/assets/LoadToolbar-CydkhQIa.js",
+    "http://127.0.0.1:4173/assets/ProjectsContainer-C6jv9xPt.js"
+  ]
+}

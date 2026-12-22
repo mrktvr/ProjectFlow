@@ -1,0 +1,888 @@
+{
+  "node": "v24.16.0",
+  "date": "2026-12-22T11:24:15.634Z",
+  "platform": "win32",
+  "audits": {
+    "app-original": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 1,
+        "high": 0,
+        "critical": 3,
+        "total": 4
+      },
+      "issues": [
+        {
+          "name": "@vitest/mocker",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=4.1.11",
+          "fix": {
+            "name": "vitest",
+            "version": "3.2.7",
+            "isSemVerMajor": false
+          },
+          "via": [
+            {
+              "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+              "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+              "severity": "moderate",
+              "range": ">=2.1.0 <4.1.11"
+            },
+            {
+              "title": "Vitest: Code injection via unauthenticated manual mock registration",
+              "url": "https://github.com/advisories/GHSA-qxg6-89mg-rqv8",
+              "severity": "moderate",
+              "range": ">=2.1.0-beta.7 <4.1.12"
+            }
+          ]
+        },
+        {
+          "name": "tinypool",
+          "severity": "critical",
+          "direct": false,
+          "range": "<=2.1.1",
+          "fix": {
+            "name": "vitest",
+            "version": "3.2.7",
+            "isSemVerMajor": false
+          },
+          "via": [
+            {
+              "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+              "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+              "severity": "critical",
+              "range": "<=2.1.0"
+            },
+            {
+              "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+              "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+              "severity": "critical",
+              "range": "<2.1.2"
+            }
+          ]
+        },
+        {
+          "name": "vite",
+          "severity": "critical",
+          "direct": true,
+          "range": "7.0.0 - 7.3.7",
+          "fix": {
+            "name": "vite",
+            "version": "7.3.8",
+            "isSemVerMajor": false
+          },
+          "via": [
+            {
+              "title": "Vite middleware may serve files starting with the same name with the public directory",
+              "url": "https://github.com/advisories/GHSA-g4jq-h2w9-997c",
+              "severity": "low",
+              "range": ">=7.0.0 <=7.0.6"
+            },
+            {
+              "title": "Vite's `server.fs` settings were not applied to HTML files",
+              "url": "https://github.com/advisories/GHSA-jqfw-vq24-v9c3",
+              "severity": "low",
+              "range": ">=7.0.0 <=7.0.6"
+            },
+            {
+              "title": "vite allows server.fs.deny bypass via backslash on Windows",
+              "url": "https://github.com/advisories/GHSA-93m4-6634-74q7",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.0.7"
+            },
+            {
+              "title": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+              "url": "https://github.com/advisories/GHSA-4w7w-66w2-5vf9",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.3.1"
+            },
+            {
+              "title": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
+              "url": "https://github.com/advisories/GHSA-p9ff-h696-f583",
+              "severity": "high",
+              "range": ">=7.0.0 <=7.3.1"
+            },
+            {
+              "title": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+              "url": "https://github.com/advisories/GHSA-v6wh-96g9-6wx3",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.3.4"
+            },
+            {
+              "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+              "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.3.6"
+            },
+            {
+              "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+              "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.3.6"
+            },
+            {
+              "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+              "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+              "severity": "high",
+              "range": ">=7.0.0 <=7.3.6"
+            },
+            {
+              "title": "Vite: Cross origin script execution through Vite custom middleware",
+              "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+              "severity": "low",
+              "range": ">=7.0.0 <=7.3.6"
+            },
+            {
+              "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+              "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.3.6"
+            },
+            {
+              "title": "vite: `server.fs.deny` bypass on Windows alternate paths",
+              "url": "https://github.com/advisories/GHSA-fx2h-pf6j-xcff",
+              "severity": "moderate",
+              "range": ">=7.0.0 <=7.3.4"
+            },
+            {
+              "title": "Vite: Network-exposed development server permits remote code execution",
+              "url": "https://github.com/advisories/GHSA-p4f5-76q4-ffq7",
+              "severity": "critical",
+              "range": ">=7.0.0 <7.3.8"
+            }
+          ]
+        },
+        {
+          "name": "vitest",
+          "severity": "critical",
+          "direct": true,
+          "range": "<=4.1.10",
+          "fix": {
+            "name": "vitest",
+            "version": "3.2.7",
+            "isSemVerMajor": false
+          },
+          "via": [
+            "@vitest/mocker",
+            {
+              "title": "When Vitest UI server is listening, arbitrary file can be read and executed",
+              "url": "https://github.com/advisories/GHSA-5xrq-8626-4rwp",
+              "severity": "critical",
+              "range": "<3.2.6"
+            },
+            {
+              "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+              "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+              "severity": "moderate",
+              "range": ">=2.1.0 <4.1.11"
+            },
+            "tinypool"
+          ]
+        }
+      ]
+    },
+    "runtime-original": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "issues": []
+    },
+    "lab-original": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 20,
+        "high": 10,
+        "critical": 0,
+        "total": 30
+      },
+      "issues": [
+        {
+          "name": "@opentelemetry/core",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<2.8.0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "OpenTelemetry Core: Unbounded memory allocation in W3C Baggage propagation",
+              "url": "https://github.com/advisories/GHSA-8988-4f7v-96qf",
+              "severity": "moderate",
+              "range": "<2.8.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-amqplib",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.46.1",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-connect",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.43.1",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-express",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.47.1",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-fs",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.19.1",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-hapi",
+          "severity": "moderate",
+          "direct": false,
+          "range": "0.24.0 - 0.45.2",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-http",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.16.0 || 0.19.1-alpha.7 - 0.218.0",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-knex",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<0.65.0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "Multiple @opentelemetry/instrumentation-* packages expose database username via unconditional db.user span attribute",
+              "url": "https://github.com/advisories/GHSA-qqmp-wf37-98f9",
+              "severity": "moderate",
+              "range": "<0.65.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-koa",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.15.0 || 0.20.0 - 0.47.1",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-mongoose",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.66.0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@opentelemetry/core",
+            {
+              "title": "Multiple @opentelemetry/instrumentation-* packages expose database username via unconditional db.user span attribute",
+              "url": "https://github.com/advisories/GHSA-qqmp-wf37-98f9",
+              "severity": "moderate",
+              "range": "<0.67.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-mysql",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<0.67.0",
+          "fix": true,
+          "via": [
+            {
+              "title": "Multiple @opentelemetry/instrumentation-* packages expose database username via unconditional db.user span attribute",
+              "url": "https://github.com/advisories/GHSA-qqmp-wf37-98f9",
+              "severity": "moderate",
+              "range": "<0.67.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-mysql2",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.66.0",
+          "fix": true,
+          "via": [
+            "@opentelemetry/sql-common",
+            {
+              "title": "Multiple @opentelemetry/instrumentation-* packages expose database username via unconditional db.user span attribute",
+              "url": "https://github.com/advisories/GHSA-qqmp-wf37-98f9",
+              "severity": "moderate",
+              "range": "<0.67.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-pg",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.72.0",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core",
+            "@opentelemetry/sql-common",
+            {
+              "title": "Multiple @opentelemetry/instrumentation-* packages expose database username via unconditional db.user span attribute",
+              "url": "https://github.com/advisories/GHSA-qqmp-wf37-98f9",
+              "severity": "moderate",
+              "range": "<0.73.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-tedious",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<0.40.0",
+          "fix": true,
+          "via": [
+            {
+              "title": "Multiple @opentelemetry/instrumentation-* packages expose database username via unconditional db.user span attribute",
+              "url": "https://github.com/advisories/GHSA-qqmp-wf37-98f9",
+              "severity": "moderate",
+              "range": "<0.40.0"
+            }
+          ]
+        },
+        {
+          "name": "@opentelemetry/instrumentation-undici",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.10.1",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/resources",
+          "severity": "moderate",
+          "direct": false,
+          "range": "0.8.0 - 2.7.1",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@opentelemetry/sdk-trace-base",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=2.7.1",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core",
+            "@opentelemetry/resources"
+          ]
+        },
+        {
+          "name": "@opentelemetry/sql-common",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=0.40.1",
+          "fix": true,
+          "via": [
+            "@opentelemetry/core"
+          ]
+        },
+        {
+          "name": "@puppeteer/browsers",
+          "severity": "high",
+          "direct": false,
+          "range": "<=2.13.2",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "extract-zip",
+            "proxy-agent"
+          ]
+        },
+        {
+          "name": "@sentry/node",
+          "severity": "moderate",
+          "direct": false,
+          "range": "8.0.0-alpha.1 - 10.53.1",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@opentelemetry/core",
+            "@opentelemetry/instrumentation-amqplib",
+            "@opentelemetry/instrumentation-connect",
+            "@opentelemetry/instrumentation-express",
+            "@opentelemetry/instrumentation-fs",
+            "@opentelemetry/instrumentation-hapi",
+            "@opentelemetry/instrumentation-http",
+            "@opentelemetry/instrumentation-knex",
+            "@opentelemetry/instrumentation-koa",
+            "@opentelemetry/instrumentation-mongoose",
+            "@opentelemetry/instrumentation-mysql",
+            "@opentelemetry/instrumentation-mysql2",
+            "@opentelemetry/instrumentation-pg",
+            "@opentelemetry/instrumentation-tedious",
+            "@opentelemetry/instrumentation-undici",
+            "@opentelemetry/resources",
+            "@opentelemetry/sdk-trace-base",
+            "minimatch"
+          ]
+        },
+        {
+          "name": "basic-ftp",
+          "severity": "high",
+          "direct": false,
+          "range": "<=6.2.3",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "basic-ftp: Quadratic-time CPU denial of service in Client.list() Unix directory-listing parser (RE_LINE backtracking)",
+              "url": "https://github.com/advisories/GHSA-c475-qrg2-pj4r",
+              "severity": "high",
+              "range": "<=6.2.0"
+            },
+            {
+              "title": "basic-ftp: Uncaught TypeError in MLSD directory-listing parser via __proto__ fact name causes DoS in Client.list()",
+              "url": "https://github.com/advisories/GHSA-5pm8-86m8-9m6r",
+              "severity": "moderate",
+              "range": "<=6.2.3"
+            },
+            {
+              "title": "basic-ftp: Uncaught exception crashes the Node.js process when a password (or resumed-download path) contains CR/LF",
+              "url": "https://github.com/advisories/GHSA-r4jh-29pc-gfqr",
+              "severity": "moderate",
+              "range": "<=6.2.2"
+            }
+          ]
+        },
+        {
+          "name": "chromium-bidi",
+          "severity": "high",
+          "direct": false,
+          "range": "0.5.13 - 157.0.8081-0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "zod"
+          ]
+        },
+        {
+          "name": "extract-zip",
+          "severity": "high",
+          "direct": false,
+          "range": "*",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "extract-zip unvalidated symlink path traversal",
+              "url": "https://github.com/advisories/GHSA-jmr9-qjv8-65gv",
+              "severity": "high",
+              "range": "<=2.0.1"
+            },
+            {
+              "title": "extract-zip allows arbitrary file writes through symlink archive entries",
+              "url": "https://github.com/advisories/GHSA-7pqw-9j4j-h8q3",
+              "severity": "high",
+              "range": "<=2.0.1"
+            }
+          ]
+        },
+        {
+          "name": "get-uri",
+          "severity": "high",
+          "direct": false,
+          "range": "5.0.0 - 8.0.1",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "basic-ftp"
+          ]
+        },
+        {
+          "name": "lighthouse",
+          "severity": "high",
+          "direct": true,
+          "range": "10.1.1-dev.20230414 - 10.1.1-dev.20230503 || 10.2.0-dev.20230504 - 13.4.0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@sentry/node",
+            "puppeteer-core"
+          ]
+        },
+        {
+          "name": "minimatch",
+          "severity": "moderate",
+          "direct": false,
+          "range": "7.0.0 - 11.0.7",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "minimatch has potential denial of service via globparts amplification",
+              "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249",
+              "severity": "moderate",
+              "range": ">=7.0.0 <11.0.1"
+            },
+            {
+              "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+              "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4",
+              "severity": "moderate",
+              "range": ">=7.4.0 <=11.0.7"
+            }
+          ]
+        },
+        {
+          "name": "pac-proxy-agent",
+          "severity": "high",
+          "direct": false,
+          "range": "6.0.0 - 9.1.0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "get-uri"
+          ]
+        },
+        {
+          "name": "proxy-agent",
+          "severity": "high",
+          "direct": false,
+          "range": "6.0.0 - 8.0.2",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "pac-proxy-agent"
+          ]
+        },
+        {
+          "name": "puppeteer-core",
+          "severity": "high",
+          "direct": false,
+          "range": "19.8.4 - 25.12.0",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@puppeteer/browsers",
+            "chromium-bidi"
+          ]
+        },
+        {
+          "name": "zod",
+          "severity": "high",
+          "direct": false,
+          "range": "<4.6.6",
+          "fix": {
+            "name": "lighthouse",
+            "version": "13.9.1",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "Zod can exhaust memory while validating oversized constrained collections",
+              "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5",
+              "severity": "high",
+              "range": "<4.6.6"
+            }
+          ]
+        }
+      ]
+    },
+    "app-candidate": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 1,
+        "high": 0,
+        "critical": 2,
+        "total": 3
+      },
+      "issues": [
+        {
+          "name": "@vitest/mocker",
+          "severity": "moderate",
+          "direct": false,
+          "range": "<=4.1.11",
+          "fix": {
+            "name": "vitest",
+            "version": "5.1.2",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+              "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+              "severity": "moderate",
+              "range": ">=2.1.0 <4.1.11"
+            },
+            {
+              "title": "Vitest: Code injection via unauthenticated manual mock registration",
+              "url": "https://github.com/advisories/GHSA-qxg6-89mg-rqv8",
+              "severity": "moderate",
+              "range": ">=2.1.0-beta.7 <4.1.12"
+            }
+          ]
+        },
+        {
+          "name": "tinypool",
+          "severity": "critical",
+          "direct": false,
+          "range": "<=2.1.1",
+          "fix": {
+            "name": "vitest",
+            "version": "5.1.2",
+            "isSemVerMajor": true
+          },
+          "via": [
+            {
+              "title": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+              "url": "https://github.com/advisories/GHSA-5gmw-xhrv-c9v3",
+              "severity": "critical",
+              "range": "<=2.1.0"
+            },
+            {
+              "title": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+              "url": "https://github.com/advisories/GHSA-85c8-ppgw-ccpr",
+              "severity": "critical",
+              "range": "<2.1.2"
+            }
+          ]
+        },
+        {
+          "name": "vitest",
+          "severity": "critical",
+          "direct": true,
+          "range": "0.0.95 - 4.1.10",
+          "fix": {
+            "name": "vitest",
+            "version": "5.1.2",
+            "isSemVerMajor": true
+          },
+          "via": [
+            "@vitest/mocker",
+            {
+              "title": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+              "url": "https://github.com/advisories/GHSA-82fw-gwwq-j7x9",
+              "severity": "moderate",
+              "range": ">=2.1.0 <4.1.11"
+            },
+            "tinypool"
+          ]
+        }
+      ]
+    },
+    "runtime-candidate": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "issues": []
+    },
+    "lab-candidate": {
+      "counts": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "issues": []
+    }
+  },
+  "checks": {
+    "resolve-app": "PASS",
+    "resolve-lab": "PASS",
+    "install-lab": "PASS",
+    "labImports": "PASS"
+  },
+  "versions": {
+    "original-baseline": {
+      "sha256": "93f70ac8a1b4bc47548056d7a0a0d2180aebe79df7c4f7387cf425da496b8644",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.0.0",
+        "vitest": "3.2.4"
+      },
+      "deprecated": []
+    },
+    "original-optimized": {
+      "sha256": "93f70ac8a1b4bc47548056d7a0a0d2180aebe79df7c4f7387cf425da496b8644",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.0.0",
+        "vitest": "3.2.4"
+      },
+      "deprecated": []
+    },
+    "original-lab": {
+      "sha256": "2d1c314a95635a305f832320d629f67de4d87eb85e1945364c0626432179dc29",
+      "direct": {
+        "lighthouse": "12.8.2",
+        "playwright-core": "1.55.0"
+      },
+      "deprecated": [
+        [
+          "node_modules/@opentelemetry/sdk-trace-base",
+          "1.30.1",
+          "Use @opentelemetry/sdk-trace package"
+        ]
+      ]
+    },
+    "candidate-baseline": {
+      "sha256": "4c2b6dca57a0c9f7b54b27894d0ee4250ff4d29d598dbe2694ac3e2e15a65f1e",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.3.8",
+        "vitest": "3.2.7"
+      },
+      "deprecated": []
+    },
+    "candidate-optimized": {
+      "sha256": "4c2b6dca57a0c9f7b54b27894d0ee4250ff4d29d598dbe2694ac3e2e15a65f1e",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.3.8",
+        "vitest": "3.2.7"
+      },
+      "deprecated": []
+    },
+    "candidate-lab": {
+      "sha256": "ac37e55bcca45596107e62d35ae4f6818cfc5f25896dbc475403104886194201",
+      "direct": {
+        "lighthouse": "13.9.1",
+        "playwright-core": "1.66.1"
+      },
+      "deprecated": []
+    }
+  },
+  "errors": [
+    "Unresolved findings in candidate. Build skipped."
+  ]
+}

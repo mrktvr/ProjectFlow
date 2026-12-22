@@ -1,0 +1,438 @@
+{
+  "chrome": "159.0.8154.59",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "samples": [
+    {
+      "step": "analytics",
+      "start": 0,
+      "end": 902.6999998092651,
+      "elapsed": 902.6999998092651,
+      "api": [
+        {
+          "name": "api:listProjects",
+          "entryType": "measure",
+          "startTime": 203.19999980926514,
+          "duration": 650.5,
+          "navigationId": 9431
+        },
+        {
+          "name": "api:listTasks",
+          "entryType": "measure",
+          "startTime": 203.39999985694885,
+          "duration": 652.6000001430511,
+          "navigationId": 9431
+        }
+      ],
+      "apiSpan": 652.8000001907349,
+      "outsideApi": 249.89999961853027,
+      "rows": 0,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-B4dIfMLA.js",
+          "bytes": 245215,
+          "start": 26.399999856948853
+        }
+      ],
+      "jsBytes": 245215,
+      "react": [
+        {
+          "id": "App",
+          "phase": "mount",
+          "actualDuration": 2.5,
+          "baseDuration": 0.8999998569488525,
+          "startTime": 197.79999995231628,
+          "commitTime": 200.59999990463257,
+          "rowEvaluations": 0
+        },
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 0.2999999523162842,
+          "baseDuration": 0.7999999523162842,
+          "startTime": 203.59999990463257,
+          "commitTime": 204.09999990463257,
+          "rowEvaluations": 0
+        },
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 0.20000004768371582,
+          "baseDuration": 0.7000000476837158,
+          "startTime": 854.6999998092651,
+          "commitTime": 855,
+          "rowEvaluations": 0
+        },
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 1,
+          "baseDuration": 0.9000000953674316,
+          "startTime": 864.5999999046326,
+          "commitTime": 865.5999999046326,
+          "rowEvaluations": 0
+        }
+      ],
+      "longTasks": 0
+    },
+    {
+      "step": "tasks",
+      "start": 984.6999998092651,
+      "end": 2570,
+      "elapsed": 1585.3000001907349,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 1585.3000001907349,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-B4dIfMLA.js",
+          "bytes": 245215,
+          "start": 26.399999856948853
+        }
+      ],
+      "jsBytes": 245215,
+      "react": [
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 262.6000018119812,
+          "baseDuration": 34.5,
+          "startTime": 985.7999999523163,
+          "commitTime": 1260.6999998092651,
+          "rowEvaluations": 10000
+        }
+      ],
+      "longTasks": 1
+    },
+    {
+      "step": "filter",
+      "start": 2716.7999999523163,
+      "end": 2892.5999999046326,
+      "elapsed": 175.79999995231628,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 175.79999995231628,
+      "rows": 3335,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-B4dIfMLA.js",
+          "bytes": 245215,
+          "start": 26.399999856948853
+        }
+      ],
+      "jsBytes": 245215,
+      "react": [
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 13.900000095367432,
+          "baseDuration": 12.099999904632568,
+          "startTime": 2717.2999999523163,
+          "commitTime": 2734.899999856949,
+          "rowEvaluations": 3335
+        }
+      ],
+      "longTasks": 1
+    },
+    {
+      "step": "reset",
+      "start": 2998.899999856949,
+      "end": 3852,
+      "elapsed": 853.1000001430511,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 853.1000001430511,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-B4dIfMLA.js",
+          "bytes": 245215,
+          "start": 26.399999856948853
+        }
+      ],
+      "jsBytes": 245215,
+      "react": [
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 144.49999809265137,
+          "baseDuration": 36.79999828338623,
+          "startTime": 2999.0999999046326,
+          "commitTime": 3154.899999856949,
+          "rowEvaluations": 10000
+        }
+      ],
+      "longTasks": 1
+    },
+    {
+      "step": "status",
+      "start": 4081.699999809265,
+      "end": 5469,
+      "elapsed": 1387.3000001907349,
+      "api": [
+        {
+          "name": "api:updateTaskStatus",
+          "entryType": "measure",
+          "startTime": 4082.2999999523163,
+          "duration": 652.8999998569489,
+          "navigationId": 9431
+        }
+      ],
+      "apiSpan": 652.8999998569489,
+      "outsideApi": 734.400000333786,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-B4dIfMLA.js",
+          "bytes": 245215,
+          "start": 26.399999856948853
+        }
+      ],
+      "jsBytes": 245215,
+      "react": [
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 25.80000066757202,
+          "baseDuration": 20.399999380111694,
+          "startTime": 4082.399999856949,
+          "commitTime": 4117.799999952316,
+          "rowEvaluations": 10000
+        },
+        {
+          "id": "App",
+          "phase": "update",
+          "actualDuration": 49.399998903274536,
+          "baseDuration": 23.199997901916504,
+          "startTime": 4737.299999952316,
+          "commitTime": 4796.699999809265,
+          "rowEvaluations": 10000
+        }
+      ],
+      "longTasks": 3
+    },
+    {
+      "step": "scroll",
+      "start": 5647.099999904633,
+      "end": 5681.199999809265,
+      "elapsed": 34.09999990463257,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 34.09999990463257,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-B4dIfMLA.js",
+          "bytes": 245215,
+          "start": 26.399999856948853
+        }
+      ],
+      "jsBytes": 245215,
+      "react": [],
+      "longTasks": 0
+    }
+  ],
+  "blocks": [
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 984.5999999046326,
+      "duration": 318,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 1303.5,
+      "duration": 1139,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2716.699999809265,
+      "duration": 109,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2826.5,
+      "duration": 60,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2998.7999999523163,
+      "duration": 201,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 3199.7999999523163,
+      "duration": 637,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4081.5999999046326,
+      "duration": 100,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4182.299999952316,
+      "duration": 490,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4735.099999904633,
+      "duration": 122,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4857.699999809265,
+      "duration": 558,
+      "navigationId": 9431,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9431,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    }
+  ]
+}

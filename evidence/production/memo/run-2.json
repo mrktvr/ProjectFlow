@@ -1,0 +1,326 @@
+{
+  "chrome": "159.0.8154.59",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "samples": [
+    {
+      "step": "analytics",
+      "start": 0,
+      "end": 864.5999999046326,
+      "elapsed": 864.5999999046326,
+      "api": [
+        {
+          "name": "api:listProjects",
+          "entryType": "measure",
+          "startTime": 179.09999990463257,
+          "duration": 651.7000000476837,
+          "navigationId": 1386
+        },
+        {
+          "name": "api:listTasks",
+          "entryType": "measure",
+          "startTime": 179.39999985694885,
+          "duration": 653.4000000953674,
+          "navigationId": 1386
+        }
+      ],
+      "apiSpan": 653.7000000476837,
+      "outsideApi": 210.89999985694885,
+      "rows": 0,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 22.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "tasks",
+      "start": 944.2999999523163,
+      "end": 2591.399999856949,
+      "elapsed": 1647.0999999046326,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 1647.0999999046326,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 22.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "filter",
+      "start": 2788.2000000476837,
+      "end": 2973.0999999046326,
+      "elapsed": 184.89999985694885,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 184.89999985694885,
+      "rows": 3335,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 22.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "reset",
+      "start": 3079.899999856949,
+      "end": 4371.5,
+      "elapsed": 1291.6000001430511,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 1291.6000001430511,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 22.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "status",
+      "start": 4646.799999952316,
+      "end": 6148.099999904633,
+      "elapsed": 1501.2999999523163,
+      "api": [
+        {
+          "name": "api:updateTaskStatus",
+          "entryType": "measure",
+          "startTime": 4647.799999952316,
+          "duration": 659.7999999523163,
+          "navigationId": 1386
+        }
+      ],
+      "apiSpan": 659.7999999523163,
+      "outsideApi": 841.5,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 22.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 2
+    },
+    {
+      "step": "scroll",
+      "start": 6350,
+      "end": 6395.799999952316,
+      "elapsed": 45.799999952316284,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 45.799999952316284,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 22.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 0
+    }
+  ],
+  "blocks": [
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 118.5,
+      "duration": 58,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 944.0999999046326,
+      "duration": 353,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 1297.8999998569489,
+      "duration": 1157,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2788,
+      "duration": 110,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2898.5999999046326,
+      "duration": 65,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 3079.7000000476837,
+      "duration": 212,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 3292.7000000476837,
+      "duration": 1059,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4681.700000047684,
+      "duration": 539,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 5354.099999904633,
+      "duration": 727,
+      "navigationId": 1386,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 1386,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    }
+  ]
+}

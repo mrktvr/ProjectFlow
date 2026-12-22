@@ -1,0 +1,58 @@
+{
+  "node": "v24.24.0",
+  "platform": "linux",
+  "date": "2026-12-22T11:38:55.130Z",
+  "audits": {},
+  "checks": {
+    "install-baseline": "PASS",
+    "domain-baseline": "PASS",
+    "test-baseline": "PASS",
+    "build-baseline": "PASS",
+    "install-optimized": "PASS",
+    "domain-optimized": "PASS",
+    "test-optimized": "PASS",
+    "build-optimized": "PASS"
+  },
+  "versions": {
+    "candidate-baseline": {
+      "sha256": "7613b5ff15466e97a26fcb877d2c434bacbf89a0837494647e81538b70915301",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.3.8"
+      },
+      "deprecated": []
+    },
+    "candidate-optimized": {
+      "sha256": "7613b5ff15466e97a26fcb877d2c434bacbf89a0837494647e81538b70915301",
+      "direct": {
+        "@reduxjs/toolkit": "2.8.2",
+        "react": "19.1.0",
+        "react-dom": "19.1.0",
+        "react-redux": "9.2.0",
+        "@types/react": "19.1.0",
+        "@types/react-dom": "19.1.0",
+        "@vitejs/plugin-react": "5.0.0",
+        "typescript": "5.8.3",
+        "vite": "7.3.8"
+      },
+      "deprecated": []
+    },
+    "candidate-lab": {
+      "sha256": "ac37e55bcca45596107e62d35ae4f6818cfc5f25896dbc475403104886194201",
+      "direct": {
+        "lighthouse": "13.9.1",
+        "playwright-core": "1.66.1"
+      },
+      "deprecated": []
+    }
+  },
+  "errors": [],
+  "mode": "offline application tests only"
+}

@@ -1,0 +1,346 @@
+{
+  "chrome": "159.0.8154.59",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "samples": [
+    {
+      "step": "analytics",
+      "start": 0,
+      "end": 927.3999998569489,
+      "elapsed": 927.3999998569489,
+      "api": [
+        {
+          "name": "api:listProjects",
+          "entryType": "measure",
+          "startTime": 238.09999990463257,
+          "duration": 651.9000000953674,
+          "navigationId": 5149
+        },
+        {
+          "name": "api:listTasks",
+          "entryType": "measure",
+          "startTime": 238.5,
+          "duration": 653.2999999523163,
+          "navigationId": 5149
+        }
+      ],
+      "apiSpan": 653.7000000476837,
+      "outsideApi": 273.69999980926514,
+      "rows": 0,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 19.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "tasks",
+      "start": 1011.8999998569489,
+      "end": 2656.7000000476837,
+      "elapsed": 1644.8000001907349,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 1644.8000001907349,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 19.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "filter",
+      "start": 2860.5,
+      "end": 3030.7999999523163,
+      "elapsed": 170.29999995231628,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 170.29999995231628,
+      "rows": 3335,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 19.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "reset",
+      "start": 3142.5999999046326,
+      "end": 4084.399999856949,
+      "elapsed": 941.7999999523163,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 941.7999999523163,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 19.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 1
+    },
+    {
+      "step": "status",
+      "start": 4301.599999904633,
+      "end": 5593.899999856949,
+      "elapsed": 1292.2999999523163,
+      "api": [
+        {
+          "name": "api:updateTaskStatus",
+          "entryType": "measure",
+          "startTime": 4302.099999904633,
+          "duration": 665.6000001430511,
+          "navigationId": 5149
+        }
+      ],
+      "apiSpan": 665.6000001430511,
+      "outsideApi": 626.6999998092651,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 19.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 3
+    },
+    {
+      "step": "scroll",
+      "start": 5778,
+      "end": 5810.799999952316,
+      "elapsed": 32.799999952316284,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 32.799999952316284,
+      "rows": 10000,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-DJSiEZYM.js",
+          "bytes": 234054,
+          "start": 19.700000047683716
+        }
+      ],
+      "jsBytes": 234054,
+      "longTasks": 0
+    }
+  ],
+  "blocks": [
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 181.39999985694885,
+      "duration": 54,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 1011.5999999046326,
+      "duration": 374,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 1386.2000000476837,
+      "duration": 1156,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2860.2000000476837,
+      "duration": 103,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 2963.899999856949,
+      "duration": 61,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 3142.399999856949,
+      "duration": 200,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 3343.2000000476837,
+      "duration": 685,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4333.700000047684,
+      "duration": 539,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 4967.599999904633,
+      "duration": 50,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    },
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 5018.099999904633,
+      "duration": 532,
+      "navigationId": 5149,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 5149,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    }
+  ]
+}

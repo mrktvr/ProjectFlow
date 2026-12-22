@@ -1,0 +1,145 @@
+{
+  "chrome": "159.0.8154.59",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "samples": [
+    {
+      "step": "analytics",
+      "start": 0,
+      "end": 830.7999999523163,
+      "elapsed": 830.7999999523163,
+      "api": [
+        {
+          "name": "api:listProjects",
+          "entryType": "measure",
+          "startTime": 144.20000004768372,
+          "duration": 651.1999998092651,
+          "navigationId": 9918
+        },
+        {
+          "name": "api:listTasks",
+          "entryType": "measure",
+          "startTime": 144.5,
+          "duration": 652.2000000476837,
+          "navigationId": 9918
+        }
+      ],
+      "apiSpan": 652.5,
+      "outsideApi": 178.29999995231628,
+      "rows": 0,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 20.09999990463257
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "tasks",
+      "start": 914.0999999046326,
+      "end": 947.3999998569489,
+      "elapsed": 33.299999952316284,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 33.299999952316284,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 20.09999990463257
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "filter",
+      "start": 1063.2999999523163,
+      "end": 1080.8999998569489,
+      "elapsed": 17.59999990463257,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 17.59999990463257,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 20.09999990463257
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "reset",
+      "start": 1177.2000000476837,
+      "end": 1197.2000000476837,
+      "elapsed": 20,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 20,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 20.09999990463257
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "status",
+      "start": 1278.3999998569489,
+      "end": 1964.0999999046326,
+      "elapsed": 685.7000000476837,
+      "api": [
+        {
+          "name": "api:updateTaskStatus",
+          "entryType": "measure",
+          "startTime": 1278.7999999523163,
+          "duration": 650.2999999523163,
+          "navigationId": 9918
+        }
+      ],
+      "apiSpan": 650.2999999523163,
+      "outsideApi": 35.40000009536743,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 20.09999990463257
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "scroll",
+      "start": 2046.3999998569489,
+      "end": 2097.5999999046326,
+      "elapsed": 51.200000047683716,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 51.200000047683716,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 20.09999990463257
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    }
+  ],
+  "blocks": []
+}

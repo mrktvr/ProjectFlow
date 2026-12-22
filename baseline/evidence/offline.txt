@@ -1,0 +1,17 @@
+✔ seed data and analytics are consistent (15.760634ms)
+✔ create project and task, then complete task; results persist in the same API instance (11.83495ms)
+✔ controlled read failures reject and a normal retry recovers (9.954062ms)
+✔ blank and duplicate project names and oversized descriptions are rejected (7.995131ms)
+✔ invalid task and project references do not mutate stored records (8.065005ms)
+✔ returned entities are isolated from the mock database (10.049655ms)
+✔ analytics handles empty dataset and projects without tasks (0.244151ms)
+✔ independent API instances start from the original seed (4.086762ms)
+✔ IDs, project distribution, reset and changes at both ends (36.982228ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 113.704867

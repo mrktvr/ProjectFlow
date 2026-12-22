@@ -1,0 +1,11 @@
+build,commit,timestamp_ms,render_ms,updaters,matched,TaskList_self_ms,TaskList_inclusive_ms
+baseline,1,5737.9,592.7,TasksContainer,True,502.5,591.2
+baseline,2,7314.2,407.6,TasksContainer + AnalyticsContainer,True,321.3,406.4
+baseline,3,11279,7.3,App,False,,
+optimized,1,1219.5,4.6,App,False,,
+optimized,2,1521,0,,False,,
+optimized,3,1596.1,20.3,,False,0.7,15.4
+optimized,4,3175.8,1.5,WindowTable + App,False,,
+optimized,5,4079.8,5.4,TasksContainer,True,1,3
+optimized,6,4737.9,3.4,TasksContainer + AnalyticsContainer,True,0.5,1.9
+optimized,7,7256.4,4.8,App,False,,

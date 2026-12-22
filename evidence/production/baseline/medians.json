@@ -1,0 +1,56 @@
+[
+  {
+    "step": "analytics",
+    "elapsed": 870.1000001430511,
+    "apiSpan": 652.1999998092651,
+    "outsideApi": 217.70000004768372,
+    "rows": 0,
+    "longTasks": 1,
+    "jsBytes": 233733
+  },
+  {
+    "step": "tasks",
+    "elapsed": 1573.2000000476837,
+    "apiSpan": 0,
+    "outsideApi": 1573.2000000476837,
+    "rows": 10000,
+    "longTasks": 1,
+    "jsBytes": 233733
+  },
+  {
+    "step": "filter",
+    "elapsed": 148.59999990463257,
+    "apiSpan": 0,
+    "outsideApi": 148.59999990463257,
+    "rows": 3335,
+    "longTasks": 1,
+    "jsBytes": 233733
+  },
+  {
+    "step": "reset",
+    "elapsed": 886.0999999046326,
+    "apiSpan": 0,
+    "outsideApi": 886.0999999046326,
+    "rows": 10000,
+    "longTasks": 1,
+    "jsBytes": 233733
+  },
+  {
+    "step": "status",
+    "elapsed": 1328.5999999046326,
+    "apiSpan": 660.7999999523163,
+    "outsideApi": 678.0999999046326,
+    "rows": 10000,
+    "longTasks": 3,
+    "jsBytes": 233733
+  },
+  {
+    "step": "scroll",
+    "elapsed": 31.300000190734863,
+    "apiSpan": 0,
+    "outsideApi": 31.300000190734863,
+    "rows": 10000,
+    "longTasks": 0,
+    "jsBytes": 233733
+  }
+]

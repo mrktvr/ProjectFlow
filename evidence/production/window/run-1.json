@@ -1,0 +1,166 @@
+{
+  "chrome": "159.0.8154.59",
+  "os": "10.0.26300",
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12500H",
+  "samples": [
+    {
+      "step": "analytics",
+      "start": 0,
+      "end": 980.7000000476837,
+      "elapsed": 980.7000000476837,
+      "api": [
+        {
+          "name": "api:listProjects",
+          "entryType": "measure",
+          "startTime": 292.40000009536743,
+          "duration": 650.7000000476837,
+          "navigationId": 9516
+        },
+        {
+          "name": "api:listTasks",
+          "entryType": "measure",
+          "startTime": 292.60000014305115,
+          "duration": 651.2999999523163,
+          "navigationId": 9516
+        }
+      ],
+      "apiSpan": 651.5,
+      "outsideApi": 329.2000000476837,
+      "rows": 0,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 24.5
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 1
+    },
+    {
+      "step": "tasks",
+      "start": 1063.6000001430511,
+      "end": 1097.4000000953674,
+      "elapsed": 33.799999952316284,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 33.799999952316284,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 24.5
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "filter",
+      "start": 1210.9000000953674,
+      "end": 1231.2000000476837,
+      "elapsed": 20.299999952316284,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 20.299999952316284,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 24.5
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "reset",
+      "start": 1335.5,
+      "end": 1364.1000001430511,
+      "elapsed": 28.600000143051147,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 28.600000143051147,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 24.5
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "status",
+      "start": 1456.9000000953674,
+      "end": 2147.600000143051,
+      "elapsed": 690.7000000476837,
+      "api": [
+        {
+          "name": "api:updateTaskStatus",
+          "entryType": "measure",
+          "startTime": 1457.5,
+          "duration": 650.2000000476837,
+          "navigationId": 9516
+        }
+      ],
+      "apiSpan": 650.2000000476837,
+      "outsideApi": 40.5,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 24.5
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    },
+    {
+      "step": "scroll",
+      "start": 2232.100000143051,
+      "end": 2298.800000190735,
+      "elapsed": 66.70000004768372,
+      "api": [],
+      "apiSpan": 0,
+      "outsideApi": 66.70000004768372,
+      "rows": 11,
+      "scripts": [
+        {
+          "name": "http://127.0.0.1:4173/assets/index-BPacN6bc.js",
+          "bytes": 235339,
+          "start": 24.5
+        }
+      ],
+      "jsBytes": 235339,
+      "longTasks": 0
+    }
+  ],
+  "blocks": [
+    {
+      "name": "self",
+      "entryType": "longtask",
+      "startTime": 229.10000014305115,
+      "duration": 61,
+      "navigationId": 9516,
+      "attribution": [
+        {
+          "name": "unknown",
+          "entryType": "taskattribution",
+          "startTime": 0,
+          "duration": 0,
+          "navigationId": 9516,
+          "containerType": "window",
+          "containerSrc": "",
+          "containerId": "",
+          "containerName": ""
+        }
+      ]
+    }
+  ]
+}
