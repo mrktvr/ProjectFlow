@@ -1,0 +1,75 @@
+ProjectFlow A3 v0.4.2 — Release verification, 2026-12-30
+Environment: Linux x86_64, Node.js 24.24.0, npm 11.21.3, headless Chromium 158.0.8127.0.
+Fresh source copy (no node_modules/dist/data): npm ci --offline --no-audit — PASS.
+npm run build (TypeScript + Vite 7.3.8) — PASS.
+npm audit of release lockfile — 0 vulnerabilities reported at verification time.
+Build emitted upstream React Router module-level directive warnings; npm emitted environment/install-script warnings.
+Node API/Redux tests in fresh source copy:
+✔ Guest and invalid credentials are rejected (66.949867ms)
+✔ Role matrix and explicit logout (63.220165ms)
+✔ Scope applies to rows, counts and direct task reads and writes (34.29852ms)
+✔ Scope and filters across 10,000 records, failure and retry (28.627383ms)
+✔ Version check rejects stale changes (16.988457ms)
+✔ Out-of-order success and failure cannot overwrite the latest result (4.882682ms)
+✔ Manager creates a project and task, assignee sees it, updates status only (105.341326ms)
+✔ Project rename, archive and restore with write protection (82.624965ms)
+✔ Only administrator can manage roles; changes apply to existing sessions (52.983341ms)
+✔ Task validation rejects invalid fields and leaves saved data intact (56.267432ms)
+✔ Persistent workspace survives restart; failed disk commit preserves prior state (393.103119ms)
+✔ QA-11 | Stale project writes never undo another editor's changes (50.653116ms)
+✔ QA-08/09 | A late project list preserves newer edits and newly created projects (4.464461ms)
+✔ QA-11 | v0.4.0 workspace migrates without resetting tasks, roles or project data (229.876966ms)
+✔ QA-12 | Workload includes archived rows and totals by person (0.910961ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1493.037226
+
+Chromium browser tests in fresh source copy (CAPTURE=1; memory workspace):
+✓   1 tests/roles.spec.ts:17:1 › Administrator sees the full board, permissions and reports (3.0s)
+✓   2 tests/roles.spec.ts:30:1 › Manager can open reports but not permissions (3.1s)
+✓   3 tests/roles.spec.ts:39:1 › Regular user searches, retries, restores a deep link and updates own task (9.3s)
+✓   4 tests/roles.spec.ts:76:1 › Mobile layout and paging (2.8s)
+✓   5 tests/roles.spec.ts:92:1 › A bookmarked detail prompts for login and keeps its project and filters (2.4s)
+✓   6 tests/roles.spec.ts:111:1 › Back and Forward reopen the same filtered dialog (3.1s)
+✓   7 tests/roles.spec.ts:125:1 › Failed logout retains user and allows a confirmed retry (2.2s)
+✓   8 tests/roles.spec.ts:139:1 › Invalid filter returns 400 and resets the URL (2.4s)
+✓   9 tests/roles.spec.ts:152:1 › Concurrent editors receive 409 and reload the saved version (5.8s)
+✓  10 tests/zz-workflow.spec.ts:20:1 › Manager creates and edits a dated task; assignee completes it; reports reflect the update; manager deletes it (13.8s)
+✓  11 tests/zz-workflow.spec.ts:113:1 › Projects can be created, renamed, archived and restored by Manager (4.3s)
+✓  12 tests/zz-workflow.spec.ts:146:1 › Only administrator can change a role and the next sign-in respects it (5.6s)
+✓  13 tests/zzz-regression.spec.ts:52:1 › QA-08 | Reports opens a new project from another session without F5 (3.5s)
+✓  14 tests/zzz-regression.spec.ts:70:1 › QA-09 | Focus reflects archive and restore without losing the search (2.4s)
+✓  15 tests/zzz-regression.spec.ts:86:1 › QA-09 | An archive 409 refreshes the board and retains the draft (3.6s)
+✓  16 tests/zzz-regression.spec.ts:108:3 › QA-10 | Esc and Close are blocked on create until a delayed 500 is visible (2.0s)
+✓  17 tests/zzz-regression.spec.ts:108:3 › QA-10 | Esc and Close are blocked on edit until a delayed 500 is visible (1.7s)
+✓  18 tests/zzz-regression.spec.ts:108:3 › QA-10 | Esc and Close are blocked on status until a delayed 500 is visible (1.5s)
+✓  19 tests/zzz-regression.spec.ts:108:3 › QA-10 | Esc and Close are blocked on delete until a delayed 500 is visible (1.7s)
+✓  20 tests/zzz-regression.spec.ts:170:1 › QA-11 | Project editor keeps its original version on focus, reloads and saves after 409 (4.4s)
+✓  21 tests/zzz-regression.spec.ts:204:1 › QA-14 | Unbroken project text fits the board and Reports cards (3.1s)
+21 passed (1.5m)
+
+Browser screenshots included in docs/ were generated during the clean run.
+Persistence and restart are tested by the API suite in a temporary local file.
+Windows and a physical mobile device were not tested. These logs were captured before GitHub publication.
+Independent QA later passed on a full rerun (15 Node tests and 21 Chromium tests). The first independent browser run timed out in one workflow scenario (20/21).
+
+QA-14 | Same regression on v0.4.1 (FAIL) and v0.4.2 (PASS).
+Project name = W x 120, description = X x 200. Height = 844 CSS px. Values = scrollWidth/clientWidth in CSS px.
+320 board HTML: 1614/320 -> 320/320
+320 board P: 1600/291 -> 291/291
+320 reports A: 2222/289 -> 289/289
+320 reports H2: 2196/237 -> 237/237
+390 board HTML: 1618/390 -> 390/390
+390 board P: 1600/355 -> 355/355
+390 reports A: 2222/353 -> 353/353
+390 reports H2: 2196/301 -> 301/301
+1280 board HTML: 1889/1280 -> 1280/1280
+1280 board P: 1600/676 -> 676/676
+1280 reports A: 2222/302 -> 302/302
+1280 reports H2: 2196/250 -> 250/250
+All 13 standard screenshots from the clean run matched the v0.4.1 release PNGs byte for byte.
